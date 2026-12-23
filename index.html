@@ -1,12 +1,63 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="th" data-theme="light">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Shan Voice Keyboard Prototype</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+  <!-- Primary SEO Meta Tags -->
+  <title>Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ ไทย อังกฤษ ฟรี</title>
+  <meta name="title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ ไทย อังกฤษ ฟรี" />
+  <meta name="description" content="เว็บแปลงเสียงพูดเป็นข้อความ (Speech-to-Text) ฟรีด้วย AI รองรับภาษาไทใหญ่ (ၵႂၢမ်းတႆး / Shan), ภาษาไทย, อังกฤษ, พม่า, จีน และญี่ปุ่น ใช้งานได้ทั้งบนมือถือและคอมพิวเตอร์" />
+  <meta name="keywords" content="แปลงเสียงเป็นข้อความ, ภาษาไทใหญ่, Shan Voice to Text, Shan Speech to Text, ၵႂၢမ်းတႆး, พิมพ์ด้วยเสียง, ถอดเสียง AI, Khurkham, speech recognition" />
+  <meta name="author" content="Khurkham" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#2563eb" />
+  <link rel="canonical" href="https://khurkham.github.io/shan-stt/" />
+
+  <!-- Favicon (SVG Data URI - ใช้งานได้ทันทีไม่ต้องมีไฟล์รูปแยก) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='25' y='14' width='14' height='24' rx='7' fill='%23fff'/%3E%3Cpath d='M18 31a14 14 0 0 0 28 0M32 45v7M24 52h16' stroke='%23fff' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Crect x='25' y='14' width='14' height='24' rx='7' fill='%23fff'/%3E%3Cpath d='M18 31a14 14 0 0 0 28 0M32 45v7M24 52h16' stroke='%23fff' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
+
+  <!-- Open Graph / Facebook / LINE -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://khurkham.github.io/shan-stt/" />
+  <meta property="og:title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ & หลายภาษา" />
+  <meta property="og:description" content="ถอดเสียงพูดเป็นข้อความด้วย AI รองรับภาษาไทใหญ่ (Shan), ไทย, อังกฤษ, พม่า, จีน และตรวจจับภาษาอัตโนมัติ ใช้งานฟรีทุกอุปกรณ์" />
+  <meta property="og:locale" content="th_TH" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ" />
+  <meta name="twitter:description" content="เว็บแปลงเสียงพูดเป็นข้อความรองรับภาษาไทใหญ่ ไทย อังกฤษ พม่า จีน ใช้งานง่ายบนทุกแพลตฟอร์ม" />
+
+  <!-- Structured Data (JSON-LD) สำหรับ Google Rich Results -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebApplication",
+      "name": "Shan AI Voice to Text",
+      "url": "https://khurkham.github.io/shan-stt/",
+      "description": "เว็บแอปพลิเคชันแปลงเสียงพูดเป็นข้อความ (Speech-to-Text) รองรับภาษาไทใหญ่ (shn), ไทย, อังกฤษ, พม่า, จีน และญี่ปุ่น",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "All",
+      "inLanguage": ["th", "shn", "en", "my", "zh", "ja"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "THB"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Khurkham"
+      }
+    }
+  </script>
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
+
   <style>
     @font-face {
       font-family: 'NamTeng2017';
@@ -15,311 +66,508 @@
     }
 
     :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --kb-bg: #e9ecf1;
-      --key-bg: #ffffff;
-      --key-alt: #d2d7e0;
-      --text: #1e293b;
+      --bg: #f4f7fb;
+      --bg-accent: radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.08), transparent 45%),
+                   radial-gradient(circle at 85% 20%, rgba(79, 70, 229, 0.08), transparent 45%);
+      --card: #ffffff;
+      --surface: #f8fafc;
+      --text: #0f172a;
       --muted: #64748b;
-      --primary: #1a73e8;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-hover: #1d4ed8;
+      --accent: #4f46e5;
       --danger: #dc2626;
-      --shan-font: 'NamTeng2017', 'Padauk', 'Kanit', sans-serif;
+      --success: #059669;
+      --warn: #d97706;
+      --shadow: 0 12px 36px rgba(15, 23, 42, 0.07);
+      --radius: 20px;
+      --shan-font: 'CustomFont', 'NamTeng2017', 'Padauk', 'Kanit', sans-serif;
     }
 
-    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-accent: radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.14), transparent 45%),
+                   radial-gradient(circle at 85% 20%, rgba(99, 102, 241, 0.14), transparent 45%);
+      --card: #111827;
+      --surface: #1e293b;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: #293548;
+      --shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+
     body {
-      margin: 0;
-      background: #0f172a;
       font-family: 'Kanit', var(--shan-font);
-      display: flex;
-      justify-content: center;
-      min-height: 100vh;
-    }
-
-    .phone-frame {
-      width: 100%;
-      max-width: 440px;
-      height: 100dvh;
-      background: var(--surface);
-      display: flex;
-      flex-direction: column;
-      overflow: hidden;
-      position: relative;
-      box-shadow: 0 0 40px rgba(0, 0, 0, 0.35);
-    }
-
-    /* พื้นที่ช่องค้นหาและประวัติ (จำลองแอปปลายทาง) */
-    .app-area {
-      flex: 1;
-      display: flex;
-      flex-direction: column;
-      background: #fff;
-      overflow-y: auto;
-      padding: 12px 14px 8px;
-    }
-
-    .search-bar {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      padding: 10px 14px;
-      border-bottom: 1px solid #e2e8f0;
-      background: #fff;
-    }
-
-    .search-bar input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 1.05rem;
-      font-family: var(--shan-font);
+      background-color: var(--bg);
+      background-image: var(--bg-accent);
       color: var(--text);
-      background: transparent;
-    }
-
-    .search-icon-btn {
-      border: none;
-      background: transparent;
-      font-size: 1.2rem;
-      color: #475569;
-      cursor: pointer;
-      padding: 4px;
-    }
-
-    .history-list {
-      margin-top: 8px;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
+      line-height: 1.5;
+      transition: background-color 0.25s, color 0.25s;
     }
 
-    .history-item {
+    /* Header */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg) 82%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 12px 20px;
       display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 12px 6px;
-      font-family: var(--shan-font);
-      font-size: 0.98rem;
-      color: #1f2937;
-      border-bottom: 1px solid #f1f5f9;
-      cursor: pointer;
-    }
-    .history-item:hover { background: #f8fafc; }
-    .history-clock {
-      color: #94a3b8;
-      font-size: 0.95rem;
-    }
-
-    /* ตัวคีย์บอร์ดด้านล่าง */
-    .keyboard-shell {
-      background: var(--kb-bg);
-      user-select: none;
-      border-top: 1px solid #d7dce4;
-      padding-bottom: max(6px, env(safe-area-inset-bottom));
-    }
-
-    /* ชั้นที่ 1: แผง Voice Typing แบบพับเก็บได้ */
-    .voice-panel {
-      display: none;
       align-items: center;
       justify-content: space-between;
-      padding: 10px 14px 8px;
-      background: #f1f3f6;
-      border-bottom: 1px solid #dfe4ec;
-      gap: 10px;
+      gap: 12px;
     }
-    .voice-panel.open { display: flex; }
 
-    .vp-left {
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.15rem;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-text strong {
+      display: block;
+      font-size: 1.05rem;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    .brand-text span {
+      font-size: 0.75rem;
+      color: var(--muted);
+    }
+
+    .nav-actions {
       display: flex;
       align-items: center;
       gap: 8px;
     }
 
-    .vp-icon-btn {
-      width: 34px;
-      height: 34px;
-      border: none;
-      background: transparent;
-      border-radius: 50%;
-      font-size: 1.15rem;
-      color: #334155;
+    .icon-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 8px 12px;
+      font-family: inherit;
+      font-size: 0.85rem;
+      font-weight: 500;
       cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: 0.15s;
+    }
+    .icon-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    /* Main Container */
+    main {
+      flex: 1;
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 24px 20px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .hero {
+      text-align: center;
+      max-width: 680px;
+      margin: 4px auto 0;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+
+    .hero h1 .grad {
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: clamp(0.92rem, 2vw, 1.02rem);
+    }
+
+    /* Workspace Grid */
+    .workspace {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    @media (max-width: 820px) {
+      .workspace { grid-template-columns: 1fr; }
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .controls-top {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    @media (max-width: 480px) {
+      .controls-top { grid-template-columns: 1fr; }
+    }
+
+    label.lbl {
+      display: block;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--muted);
+      margin-bottom: 5px;
+    }
+
+    select, input[type="url"], input[type="text"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--shan-font);
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    select:focus, input:focus { border-color: var(--primary); }
+
+    /* Status Badge */
+    .status-bar {
       display: flex;
       align-items: center;
-      justify-content: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      flex-wrap: wrap;
     }
-    .vp-icon-btn:active { background: #e2e8f0; }
 
-    .vp-center {
-      flex: 1;
-      text-align: center;
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      background: rgba(5, 150, 105, 0.12);
+      color: var(--success);
+    }
+    .status-pill.recording { background: rgba(220, 38, 38, 0.12); color: var(--danger); }
+    .status-pill.busy { background: rgba(217, 119, 6, 0.14); color: var(--warn); }
+    .status-pill .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .engine-tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    /* Visualizer */
+    .viz-panel {
+      background: #0f172a;
+      border-radius: 16px;
+      padding: 12px 14px;
+      margin-bottom: 18px;
+      color: #cbd5e1;
+    }
+    .viz-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      margin-bottom: 6px;
+    }
+    canvas#visualizer {
+      width: 100%;
+      height: 60px;
+      display: block;
+    }
+
+    /* Mic CTA */
+    .mic-center {
       display: flex;
       flex-direction: column;
       align-items: center;
-      min-width: 0;
+      gap: 12px;
+      padding: 6px 0 4px;
     }
 
-    .vp-lang-select {
-      border: none;
-      background: transparent;
-      font-family: var(--shan-font);
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: #0f172a;
-      cursor: pointer;
-      outline: none;
-      padding: 2px 6px;
-      border-radius: 8px;
-      text-align: center;
-    }
-    .vp-lang-select:active { background: #e2e8f0; }
-
-    .vp-status {
-      font-size: 0.78rem;
-      color: #475569;
-      margin-top: 2px;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      max-width: 210px;
-    }
-
-    .vp-mic-btn {
-      width: 56px;
-      height: 56px;
+    #micBtn {
+      width: 88px;
+      height: 88px;
       border-radius: 50%;
       border: none;
-      background: #ffffff;
-      color: #0f172a;
-      font-size: 1.45rem;
-      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      transition: 0.2s;
-    }
-    .vp-mic-btn.recording {
-      background: var(--danger);
+      background: linear-gradient(135deg, var(--primary), var(--accent));
       color: #fff;
-      box-shadow: 0 0 0 8px rgba(220, 38, 38, 0.2);
-      animation: pulse 1.1s infinite;
+      font-size: 2.1rem;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.4);
+      transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
     }
+    #micBtn:hover { transform: scale(1.05); }
+    #micBtn:active { transform: scale(0.97); }
+    #micBtn.recording {
+      background: var(--danger);
+      box-shadow: 0 0 0 12px rgba(220, 38, 38, 0.18), 0 10px 24px rgba(220, 38, 38, 0.35);
+      animation: pulse 1.2s infinite;
+    }
+    #micBtn:disabled { opacity: 0.55; cursor: not-allowed; }
+
     @keyframes pulse {
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.06); }
     }
 
-    /* ชั้นที่ 2: แถบ Toolbar */
-    .toolbar {
+    .mic-hint {
+      font-size: 0.86rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    /* Secondary Audio Tools */
+    .tool-row {
+      display: flex;
+      gap: 8px;
+      margin-top: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      flex: 1;
+      min-width: 120px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 500;
+      cursor: pointer;
+      text-align: center;
+      transition: 0.15s;
+    }
+    .btn:hover { border-color: var(--primary); color: var(--primary); }
+    .btn.primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+    .btn.primary:hover { background: var(--primary-hover); color: #fff; }
+    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+    audio#audioPlayer {
+      width: 100%;
+      margin-top: 12px;
+      display: none;
+    }
+
+    .alert {
+      display: none;
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.86rem;
+      background: rgba(220, 38, 38, 0.1);
+      color: #b91c1c;
+      border: 1px solid rgba(220, 38, 38, 0.25);
+    }
+    [data-theme="dark"] .alert { color: #fca5a5; }
+    .alert.show { display: block; }
+
+    /* Output Card */
+    .output-head {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 6px 14px;
-      gap: 10px;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .output-head h2 {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 600;
     }
 
-    .tb-left {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-    }
-
-    .tb-btn {
-      width: 34px;
-      height: 34px;
-      border: none;
-      background: transparent;
-      border-radius: 50%;
-      font-size: 1.15rem;
-      color: #1e293b;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .tb-btn.active {
-      background: #dbeafe;
-      color: var(--primary);
-    }
-
-    .brand-badge {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: #0f172a;
-      color: #fff;
-      font-weight: 700;
+    #interim {
+      min-height: 20px;
       font-size: 0.9rem;
+      color: var(--muted);
+      font-style: italic;
+      margin-bottom: 6px;
+      font-family: var(--shan-font);
+    }
+
+    textarea#output {
+      width: 100%;
+      min-height: 220px;
+      padding: 14px;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      background: var(--surface);
+      color: var(--text);
+      font-family: var(--shan-font);
+      font-size: 1.15rem;
+      line-height: 1.8;
+      resize: vertical;
+      outline: none;
+      transition: border-color 0.15s;
+    }
+    textarea#output:focus { border-color: var(--primary); }
+
+    .output-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.78rem;
+      color: var(--muted);
+      margin: 8px 0 12px;
+    }
+
+    /* Font Upload Bar */
+    .font-bar {
       display: flex;
       align-items: center;
-      justify-content: center;
-      border: 2px solid #cbd5e1;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      border: 1px dashed var(--border);
+      background: var(--surface);
+      margin-top: 14px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      flex-wrap: wrap;
     }
-
-    .tb-hint {
-      font-size: 0.72rem;
-      color: #64748b;
-    }
-
-    /* แผงอีโมจิ */
-    .emoji-bar {
-      display: none;
-      gap: 6px;
-      padding: 4px 10px 8px;
-      overflow-x: auto;
-    }
-    .emoji-bar.open { display: flex; }
-    .emoji-btn {
-      border: none;
-      background: #fff;
-      border-radius: 8px;
-      font-size: 1.25rem;
-      padding: 4px 8px;
+    .font-bar label {
+      color: var(--primary);
+      font-weight: 500;
       cursor: pointer;
     }
 
-    /* ชั้นที่ 3: แป้นพิมพ์หลัก */
-    .kb-rows {
+    /* History */
+    .history-list {
       display: flex;
       flex-direction: column;
-      gap: 6px;
-      padding: 2px 5px 6px;
+      gap: 8px;
+      margin-top: 12px;
+      max-height: 260px;
+      overflow-y: auto;
     }
-
-    .kb-row {
+    .history-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
       display: flex;
-      gap: 4px;
-      justify-content: center;
+      justify-content: space-between;
+      gap: 12px;
+      align-items: flex-start;
     }
-
-    .key {
+    .history-text {
       flex: 1;
-      height: 42px;
-      border: none;
-      border-radius: 6px;
-      background: var(--key-bg);
-      color: #0f172a;
       font-family: var(--shan-font);
-      font-size: 1.05rem;
-      font-weight: 400;
-      box-shadow: 0 1px 0 rgba(15, 23, 42, 0.25);
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 0 2px;
+      font-size: 0.98rem;
+      word-break: break-word;
     }
-    .key:active { background: #dbeafe; transform: translateY(1px); }
-    .key.alt { background: var(--key-alt); font-size: 0.9rem; font-family: 'Kanit', sans-serif; }
-    .key.wide { flex: 1.5; }
-    .key.space { flex: 4; font-family: var(--shan-font); font-size: 0.92rem; color: #334155; }
-    .key.enter { flex: 1.5; background: #c7d6ec; font-size: 1.15rem; }
+    .history-meta {
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
 
-    /* Modal ตั้งค่า API */
-    .modal-bg {
+    /* Features (SEO Content Section) */
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+    @media (max-width: 720px) {
+      .features { grid-template-columns: 1fr; }
+    }
+    .feature-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .feature-box h3 {
+      margin: 6px 0 4px;
+      font-size: 0.98rem;
+    }
+    .feature-box p {
+      margin: 0;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    /* Modal */
+    .modal-backdrop {
       display: none;
       position: fixed;
       inset: 0;
@@ -327,421 +575,708 @@
       align-items: center;
       justify-content: center;
       padding: 16px;
-      z-index: 40;
+      z-index: 50;
     }
-    .modal-bg.open { display: flex; }
+    .modal-backdrop.open { display: flex; }
     .modal {
       width: 100%;
-      max-width: 380px;
-      background: #fff;
-      border-radius: 16px;
-      padding: 18px;
+      max-width: 460px;
+      background: var(--card);
+      color: var(--text);
+      border-radius: 18px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
     }
-    .modal h3 { margin: 0 0 8px; font-size: 1.05rem; }
-    .modal input {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid #cbd5e1;
-      border-radius: 10px;
-      font-family: inherit;
-      font-size: 0.9rem;
-      margin: 6px 0 12px;
-    }
+    .modal h3 { margin: 0 0 8px; font-size: 1.1rem; }
+    .modal p { margin: 0 0 12px; font-size: 0.85rem; color: var(--muted); }
     .modal-actions {
       display: flex;
       gap: 8px;
+      margin-top: 14px;
       justify-content: flex-end;
     }
-    .m-btn {
-      padding: 8px 14px;
-      border-radius: 10px;
-      border: 1px solid #cbd5e1;
-      background: #f8fafc;
-      font-family: inherit;
-      cursor: pointer;
-    }
-    .m-btn.primary {
-      background: var(--primary);
-      border-color: var(--primary);
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: #0f172a;
       color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      opacity: 0;
+      transition: 0.25s;
+      z-index: 60;
+      pointer-events: none;
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
     }
   </style>
 </head>
 <body>
-  <div class="phone-frame">
-    <!-- ช่องค้นหาจำลอง -->
-    <div class="search-bar">
-      <button class="search-icon-btn" id="clearInputBtn" title="ล้างข้อความ">＋</button>
-      <input type="text" id="targetInput" placeholder="ถาม Google หรือกดไมค์เพื่อพูด..." />
-      <button class="search-icon-btn" id="topMicBtn" title="เปิดแผงพูด">🎤</button>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="./">
+        <div class="brand-icon" aria-hidden="true">🎙️</div>
+        <div class="brand-text">
+          <strong>Shan AI Voice to Text</strong>
+          <span>แปลงเสียงพูดเป็นข้อความหลายภาษา</span>
+        </div>
+      </a>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="สลับธีมมืด/สว่าง">🌙 ธีม</button>
+        <button class="icon-btn" id="openSettingsBtn" aria-label="ตั้งค่า API">⚙️ ตั้งค่า API</button>
+      </div>
     </div>
+  </header>
 
-    <!-- รายการประวัติจำลอง -->
-    <div class="app-area">
+  <main>
+    <section class="hero">
+      <h1>แปลงเสียงพูดเป็นข้อความ <span class="grad">รองรับภาษาไทใหญ่ & หลายภาษา</span></h1>
+      <p>พูดเป็นภาษาไทใหญ่ (ၵႂၢမ်းတႆး), ไทย, อังกฤษ, พม่า, จีน หรือญี่ปุ่น ให้ AI พิมพ์ออกมาเป็นข้อความทันที ใช้งานฟรีบนมือถือและคอมพิวเตอร์</p>
+    </section>
+
+    <section class="workspace" aria-label="พื้นที่แปลงเสียงพูดเป็นข้อความ">
+      <!-- ฝั่งซ้าย: ควบคุมไมโครโฟน -->
+      <div class="card">
+        <div class="controls-top">
+          <div>
+            <label class="lbl" for="langSelect">เลือกภาษา (Language)</label>
+            <select id="langSelect">
+              <option value="shn">ภาษาไทใหญ่ (ၵႂၢမ်းတႆး - shn)</option>
+              <option value="auto">Auto (ตรวจจับภาษาอัตโนมัติ)</option>
+              <option value="th">ภาษาไทย (th)</option>
+              <option value="en">English (en)</option>
+              <option value="my">မြန်မာ / พม่า (my)</option>
+              <option value="zh">中文 / จีน (zh)</option>
+              <option value="ja">日本語 / ญี่ปุ่น (ja)</option>
+            </select>
+          </div>
+          <div>
+            <label class="lbl" for="modeSelect">โหมดการทำงาน</label>
+            <select id="modeSelect">
+              <option value="api">AI Server API (แม่นยำ / ไทใหญ่)</option>
+              <option value="realtime">Real-time เบราว์เซอร์ (เร็ว)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="status-bar">
+          <div class="status-pill" id="statusPill">
+            <span class="dot"></span>
+            <span id="statusText">พร้อมใช้งาน</span>
+          </div>
+          <span class="engine-tag" id="engineTag">Engine: AI Backend API</span>
+        </div>
+
+        <div class="viz-panel">
+          <div class="viz-meta">
+            <span id="timerText">00:00</span>
+            <span id="vizLabel">คลื่นเสียงพร้อมรับคำพูด</span>
+          </div>
+          <canvas id="visualizer" width="560" height="60"></canvas>
+        </div>
+
+        <div class="mic-center">
+          <button id="micBtn" type="button" aria-label="กดเพื่อเริ่มหรือหยุดพูด">🎤</button>
+          <div class="mic-hint" id="micHint">กดปุ่มไมโครโฟนเพื่อเริ่มพูด แล้วกดอีกครั้งเมื่อพูดจบ</div>
+        </div>
+
+        <div class="tool-row">
+          <label class="btn" for="audioFileInput">📁 อัปโหลดไฟล์เสียง</label>
+          <input type="file" id="audioFileInput" accept="audio/*" hidden />
+          <button class="btn primary" id="sendApiBtn" type="button" disabled>🚀 ถอดเสียงอีกครั้ง</button>
+          <button class="btn" id="downloadAudioBtn" type="button" disabled>💾 โหลดเสียง</button>
+        </div>
+
+        <audio id="audioPlayer" controls></audio>
+        <div class="alert" id="errorAlert" role="alert"></div>
+
+        <div class="font-bar">
+          <span id="fontStatus">ฟอนต์แสดงผล: NamTeng2017 / Padauk</span>
+          <label for="fontUpload">⬆️ อัปโหลดฟอนต์ .ttf</label>
+          <input type="file" id="fontUpload" accept=".ttf,.otf,.woff,.woff2" hidden />
+        </div>
+      </div>
+
+      <!-- ฝั่งขวา: ข้อความผลลัพธ์ -->
+      <div class="card">
+        <div class="output-head">
+          <h2>ผลลัพธ์ข้อความ</h2>
+          <div style="display:flex;gap:6px;">
+            <button class="icon-btn" id="copyBtn" type="button">📋 คัดลอก</button>
+            <button class="icon-btn" id="downloadTxtBtn" type="button">⬇️ .txt</button>
+            <button class="icon-btn" id="clearBtn" type="button">🗑️ ล้าง</button>
+          </div>
+        </div>
+
+        <div id="interim" aria-live="polite"></div>
+        <textarea id="output" placeholder="ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง"></textarea>
+
+        <div class="output-meta">
+          <span id="charCount">0 ตัวอักษร</span>
+          <span id="detectedInfo">ยังไม่มีข้อมูลการถอดเสียง</span>
+        </div>
+
+        <div class="tool-row" style="margin-top:0;">
+          <button class="btn" id="saveHistoryBtn" type="button">💾 บันทึกลงประวัติ</button>
+          <button class="btn" id="appendSpaceBtn" type="button">␣ เว้นวรรค</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ประวัติการใช้งาน -->
+    <section class="card" aria-label="ประวัติการถอดเสียง">
+      <div class="output-head">
+        <h2>ประวัติการถอดเสียงล่าสุด</h2>
+        <button class="icon-btn" id="clearHistoryBtn" type="button">ล้างประวัติทั้งหมด</button>
+      </div>
       <div class="history-list" id="historyList">
-        <div class="history-item"><span class="history-clock">🕒</span><span>မႂ်ႇသုင်ၶႃႈ ယူႇလီၵၼ်ႁိုဝ်</span></div>
-        <div class="history-item"><span class="history-clock">🕒</span><span>ที่เที่ยวแม่ฮ่องสอน</span></div>
-        <div class="history-item"><span class="history-clock">🕒</span><span>ข้อคิดธรรมะสั้นๆ</span></div>
+        <div style="color:var(--muted);font-size:0.88rem;">ยังไม่มีประวัติการถอดเสียง</div>
       </div>
-    </div>
+    </section>
 
-    <!-- คีย์บอร์ดด้านล่าง -->
-    <div class="keyboard-shell">
-      <!-- ชั้นที่ 1: Voice Panel (เปิดค้างไว้ให้ทดสอบได้ทันที) -->
-      <div class="voice-panel open" id="voicePanel">
-        <div class="vp-left">
-          <button class="vp-icon-btn" id="collapseVoiceBtn" title="พับปิดแผงพูด">←</button>
-          <button class="vp-icon-btn" id="openSettingsBtn" title="ตั้งค่า API ภาษาไทใหญ่">✦</button>
-        </div>
-        <div class="vp-center">
-          <select class="vp-lang-select" id="voiceLang">
-            <option value="shn">တႆး (ไทใหญ่) ⌄</option>
-            <option value="th-TH">ไทย ⌄</option>
-            <option value="my-MM">မြန်မာ ⌄</option>
-            <option value="en-US">English ⌄</option>
-          </select>
-          <div class="vp-status" id="vpStatus">กดไมค์แล้วพูดได้เลย</div>
-        </div>
-        <button class="vp-mic-btn" id="vpMicBtn" title="กดเริ่ม/หยุดพูด">🎤</button>
-      </div>
+    <!-- จุดเด่นของระบบ (ดีต่อ SEO และผู้ใช้งานใหม่) -->
+    <section class="features" aria-label="คุณสมบัติหลัก">
+      <article class="feature-box">
+        <div aria-hidden="true" style="font-size:1.4rem;">🗣️</div>
+        <h3>รองรับภาษาไทใหญ่ (Shan)</h3>
+        <p>เชื่อมต่อโมเดล AI เฉพาะภาษาไทใหญ่ พร้อมระบบแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน</p>
+      </article>
+      <article class="feature-box">
+        <div aria-hidden="true" style="font-size:1.4rem;">🌐</div>
+        <h3>พูดได้หลายภาษาในเว็บเดียว</h3>
+        <p>รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมดตรวจจับอัตโนมัติ (Auto) พูดภาษาไหนระบบเขียนเป็นภาษานั้น</p>
+      </article>
+      <article class="feature-box">
+        <div aria-hidden="true" style="font-size:1.4rem;">📱</div>
+        <h3>ใช้งานได้ทุกอุปกรณ์</h3>
+        <p>ออกแบบ Responsive สำหรับ Android, iPhone, iPad และคอมพิวเตอร์ ทั้งแบบพูดสดและอัปโหลดไฟล์เสียง</p>
+      </article>
+    </section>
+  </main>
 
-      <!-- ชั้นที่ 2: Toolbar -->
-      <div class="toolbar">
-        <div class="tb-left">
-          <div class="brand-badge" title="Khurkham Keyboard">K</div>
-          <button class="tb-btn" id="tbTranslateBtn" title="ทดสอบแทรกข้อความไทใหญ่">文</button>
-          <button class="tb-btn active" id="tbMicBtn" title="เปิด/ปิดแผง Voice Typing">🎤</button>
-          <button class="tb-btn" id="tbEmojiBtn" title="อีโมจิ">😊</button>
-        </div>
-        <div class="tb-hint" id="modeHint">โหมด: API (Shan)</div>
-      </div>
-
-      <!-- แผงอีโมจิ -->
-      <div class="emoji-bar" id="emojiBar">
-        <button class="emoji-btn">🙏</button>
-        <button class="emoji-btn">😊</button>
-        <button class="emoji-btn">❤️</button>
-        <button class="emoji-btn">👍</button>
-        <button class="emoji-btn">🌸</button>
-        <button class="emoji-btn">🎉</button>
-        <button class="emoji-btn">✨</button>
-        <button class="emoji-btn">☕</button>
-      </div>
-
-      <!-- ชั้นที่ 3: แป้นพิมพ์หลัก -->
-      <div class="kb-rows" id="kbRows"></div>
-    </div>
-  </div>
+  <footer>
+    © 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham • รองรับทุกเบราว์เซอร์สมัยใหม่ (แนะนำ Google Chrome)
+  </footer>
 
   <!-- Modal ตั้งค่า API -->
-  <div class="modal-bg" id="settingsModal">
+  <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
     <div class="modal">
-      <h3>⚙️ ตั้งค่า API สำหรับภาษาไทใหญ่</h3>
-      <p style="font-size:0.82rem;color:#64748b;margin:0;">
-        ใส่ URL ของ FastAPI Backend (<code>/api/transcribe</code>) ที่รัน <code>k1ngtai/shan-stt-v2</code>
-      </p>
-      <input type="url" id="apiUrlInput" placeholder="https://your-space.hf.space/api/transcribe" />
-      <div style="margin-bottom:10px;">
-        <button class="m-btn" id="mockShanBtn" style="width:100%;">🧪 จำลองผลการพูดภาษาไทใหญ่ (ไม่ต้องต่อ API)</button>
-      </div>
+      <h3 id="settingsTitle">⚙️ ตั้งค่า Backend API</h3>
+      <p>ใส่ลิงก์ endpoint <code>/api/transcribe</code> จาก Google Colab (Cloudflare Tunnel) หรือ Hugging Face Spaces</p>
+      <label class="lbl" for="apiUrlInput">API URL</label>
+      <input type="url" id="apiUrlInput" placeholder="https://xxxx.trycloudflare.com/api/transcribe" />
       <div class="modal-actions">
-        <button class="m-btn" id="closeModalBtn">ปิด</button>
-        <button class="m-btn primary" id="saveModalBtn">บันทึก</button>
+        <button class="btn" id="resetApiBtn" type="button" style="flex:0 0 auto;">คืนค่าเริ่มต้น</button>
+        <button class="btn" id="closeSettingsBtn" type="button" style="flex:0 0 auto;">ยกเลิก</button>
+        <button class="btn primary" id="saveSettingsBtn" type="button" style="flex:0 0 auto;">บันทึก</button>
       </div>
     </div>
   </div>
 
+  <div class="toast" id="toast"></div>
+
   <script>
-    const LAYOUTS = {
-      th: {
-        label: 'ไทย',
-        rows: [
-          ['ๅ', '/', '_', 'ภ', 'ถ', 'ุ', 'ึ', 'ค', 'ต', 'จ', 'ข', 'ช'],
-          ['ๆ', 'ไ', 'ำ', 'พ', 'ะ', 'ั', 'ี', 'ร', 'น', 'ย', 'บ', 'ล'],
-          ['ฟ', 'ห', 'ก', 'ด', 'เ', '้', '่', 'า', 'ส', 'ว', 'ง'],
-          ['⇧', 'ผ', 'ป', 'แ', 'อ', 'ิ', 'ื', 'ท', 'ม', 'ใ', 'ฝ', '⌫'],
-        ],
-      },
-      shn: {
-        label: 'တႆး',
-        rows: [
-          ['ၸ', 'တ', 'ၼ', 'မ', 'ဢ', 'ပ', 'ၵ', 'င', 'ဝ', 'ႁ', 'ထ'],
-          ['ေ', 'ႄ', 'ိ', '်', 'ါ', '့', 'ြ', 'ု', 'ူ', 'း', 'ႇ'],
-          ['ၽ', 'ၶ', 'လ', 'သ', 'ၺ', 'ယ', 'ရ', 'ီ', 'ံ', 'ႈ'],
-          ['⇧', 'ွ', 'ႂ', 'ျ', 'ဲ', 'ႉ', 'ႊ', 'ဵ', '⌫'],
-        ],
-      },
-      en: {
-        label: 'English',
-        rows: [
-          ['q', 'w', 'e', 'r', 't', 'y', 'u', 'i', 'o', 'p'],
-          ['a', 's', 'd', 'f', 'g', 'h', 'j', 'k', 'l'],
-          ['⇧', 'z', 'x', 'c', 'v', 'b', 'n', 'm', '⌫'],
-        ],
-      },
+    const DEFAULT_API_URL = 'https://rochester-beverages-awarded-watched.trycloudflare.com/api/transcribe';
+    const SPEECH_LANG_MAP = {
+      th: 'th-TH',
+      en: 'en-US',
+      my: 'my-MM',
+      zh: 'zh-CN',
+      ja: 'ja-JP',
+      auto: 'th-TH',
+      shn: 'th-TH',
     };
 
-    const layoutOrder = ['th', 'shn', 'en'];
-    let currentLayout = 'th';
-    let apiUrl = localStorage.getItem('kb_shan_api_url') || '';
-    let isRecording = false;
-    let recognition = null;
-    let mediaRecorder = null;
-    let audioChunks = [];
+    const state = {
+      apiUrl: localStorage.getItem('shan_stt_api_url') || DEFAULT_API_URL,
+      isRecording: false,
+      recognition: null,
+      mediaRecorder: null,
+      audioChunks: [],
+      audioBlob: null,
+      audioUrl: null,
+      stream: null,
+      audioCtx: null,
+      analyser: null,
+      rafId: null,
+      timerId: null,
+      seconds: 0,
+      history: JSON.parse(localStorage.getItem('shan_stt_history') || '[]'),
+    };
 
     const el = (id) => document.getElementById(id);
-    const targetInput = el('targetInput');
-    const voicePanel = el('voicePanel');
-    const tbMicBtn = el('tbMicBtn');
-    const voiceLang = el('voiceLang');
-    const vpStatus = el('vpStatus');
-    const vpMicBtn = el('vpMicBtn');
-    const kbRows = el('kbRows');
-    const modeHint = el('modeHint');
+    const langSelect = el('langSelect');
+    const modeSelect = el('modeSelect');
+    const statusPill = el('statusPill');
+    const statusText = el('statusText');
+    const engineTag = el('engineTag');
+    const timerText = el('timerText');
+    const vizLabel = el('vizLabel');
+    const micBtn = el('micBtn');
+    const micHint = el('micHint');
+    const sendApiBtn = el('sendApiBtn');
+    const downloadAudioBtn = el('downloadAudioBtn');
+    const audioPlayer = el('audioPlayer');
+    const errorAlert = el('errorAlert');
+    const output = el('output');
+    const interim = el('interim');
+    const charCount = el('charCount');
+    const detectedInfo = el('detectedInfo');
+    const canvas = el('visualizer');
+    const ctx = canvas.getContext('2d');
 
-    function insertText(text) {
-      const start = targetInput.selectionStart ?? targetInput.value.length;
-      const end = targetInput.selectionEnd ?? targetInput.value.length;
-      const val = targetInput.value;
-      targetInput.value = val.slice(0, start) + text + val.slice(end);
-      const pos = start + text.length;
-      targetInput.setSelectionRange(pos, pos);
-      targetInput.focus();
+    function showToast(msg) {
+      const t = el('toast');
+      t.textContent = msg;
+      t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 2200);
     }
 
-    function backspace() {
-      const start = targetInput.selectionStart ?? targetInput.value.length;
-      const end = targetInput.selectionEnd ?? targetInput.value.length;
-      const val = targetInput.value;
-      if (start !== end) {
-        targetInput.value = val.slice(0, start) + val.slice(end);
-        targetInput.setSelectionRange(start, start);
-      } else if (start > 0) {
-        targetInput.value = val.slice(0, start - 1) + val.slice(end);
-        targetInput.setSelectionRange(start - 1, start - 1);
-      }
-      targetInput.focus();
+    function setStatus(text, type = 'ok') {
+      statusText.textContent = text;
+      statusPill.className = 'status-pill' + (type === 'recording' ? ' recording' : type === 'busy' ? ' busy' : '');
     }
 
-    function renderKeyboard() {
-      const layout = LAYOUTS[currentLayout];
-      kbRows.innerHTML = '';
-
-      layout.rows.forEach((row) => {
-        const div = document.createElement('div');
-        div.className = 'kb-row';
-        row.forEach((ch) => {
-          const btn = document.createElement('button');
-          btn.className = 'key' + (ch === '⇧' || ch === '⌫' ? ' alt wide' : '');
-          btn.textContent = ch;
-          btn.onclick = () => {
-            if (ch === '⌫') backspace();
-            else if (ch === '⇧') return;
-            else insertText(ch);
-          };
-          div.appendChild(btn);
-        });
-        kbRows.appendChild(div);
-      });
-
-      // แถวล่างสุด (123, Globe, ., Spacebar, ,, 😊, Search)
-      const bottom = document.createElement('div');
-      bottom.className = 'kb-row';
-      const items = [
-        { text: '123', cls: 'key alt wide', fn: () => insertText('123') },
-        { text: '🌐', cls: 'key alt', fn: switchLayout },
-        { text: '.', cls: 'key', fn: () => insertText('.') },
-        { text: layout.label, cls: 'key space', fn: () => insertText(' ') },
-        { text: ',', cls: 'key', fn: () => insertText(',') },
-        { text: '😊', cls: 'key alt', fn: () => el('emojiBar').classList.toggle('open') },
-        { text: '🔍', cls: 'key enter', fn: submitSearch },
-      ];
-      items.forEach((it) => {
-        const b = document.createElement('button');
-        b.className = it.cls;
-        b.textContent = it.text;
-        b.onclick = it.fn;
-        bottom.appendChild(b);
-      });
-      kbRows.appendChild(bottom);
-    }
-
-    function switchLayout() {
-      const idx = (layoutOrder.indexOf(currentLayout) + 1) % layoutOrder.length;
-      currentLayout = layoutOrder[idx];
-      renderKeyboard();
-    }
-
-    function submitSearch() {
-      const text = targetInput.value.trim();
-      if (!text) return;
-      const item = document.createElement('div');
-      item.className = 'history-item';
-      item.innerHTML = `<span class="history-clock">🕒</span><span></span>`;
-      item.querySelectorAll('span')[1].textContent = text;
-      item.onclick = () => { targetInput.value = text; };
-      el('historyList').prepend(item);
-      targetInput.value = '';
-    }
-
-    // คลิกประวัติเพื่อดึงข้อความ
-    document.querySelectorAll('.history-item').forEach((item) => {
-      item.onclick = () => {
-        targetInput.value = item.querySelectorAll('span')[1].textContent;
-      };
-    });
-
-    // เปิด/ปิด Voice Panel
-    function setVoicePanel(open) {
-      voicePanel.classList.toggle('open', open);
-      tbMicBtn.classList.toggle('active', open);
-    }
-    tbMicBtn.onclick = () => setVoicePanel(!voicePanel.classList.contains('open'));
-    el('collapseVoiceBtn').onclick = () => setVoicePanel(false);
-    el('topMicBtn').onclick = () => setVoicePanel(true);
-    el('clearInputBtn').onclick = () => { targetInput.value = ''; targetInput.focus(); };
-    el('tbEmojiBtn').onclick = () => el('emojiBar').classList.toggle('open');
-    el('tbTranslateBtn').onclick = () => insertText('မႂ်ႇသုင်ၶႃႈ ');
-
-    document.querySelectorAll('.emoji-btn').forEach((b) => {
-      b.onclick = () => insertText(b.textContent);
-    });
-
-    function updateModeHint() {
-      const lang = voiceLang.value;
-      if (lang === 'shn') {
-        modeHint.textContent = apiUrl ? 'โหมด: API (Shan)' : 'โหมด: Shan (ตั้งค่า URL ที่ ✦)';
-      } else {
-        modeHint.textContent = `โหมด: Real-time (${lang})`;
-      }
-    }
-    voiceLang.onchange = () => {
-      if (isRecording) stopVoice();
-      vpStatus.textContent = 'กดไมค์แล้วพูดได้เลย';
-      updateModeHint();
-    };
-
-    // จัดการปุ่มไมค์
-    vpMicBtn.onclick = () => {
-      if (isRecording) stopVoice();
-      else startVoice();
-    };
-
-    async function startVoice() {
-      const lang = voiceLang.value;
-      if (lang === 'shn') {
-        await startShanApiRecord();
-      } else {
-        startWebSpeech(lang);
-      }
-    }
-
-    function stopVoice() {
-      isRecording = false;
-      vpMicBtn.classList.remove('recording');
-      if (recognition) {
-        try { recognition.stop(); } catch (_) {}
-      }
-      if (mediaRecorder && mediaRecorder.state !== 'inactive') {
-        mediaRecorder.stop();
-      }
-    }
-
-    function startWebSpeech(lang) {
-      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) {
-        vpStatus.textContent = 'เบราว์เซอร์นี้ไม่รองรับไมค์ Real-time';
+    function showError(msg) {
+      if (!msg) {
+        errorAlert.classList.remove('show');
         return;
       }
-      recognition = new SR();
-      recognition.lang = lang;
-      recognition.interimResults = false;
-      recognition.continuous = false;
+      errorAlert.textContent = msg;
+      errorAlert.classList.add('show');
+    }
+
+    function updateCharCount() {
+      const len = output.value.length;
+      charCount.textContent = `${len.toLocaleString('th-TH')} ตัวอักษร`;
+    }
+
+    function formatTime(sec) {
+      const m = String(Math.floor(sec / 60)).padStart(2, '0');
+      const s = String(sec % 60).padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function startTimer() {
+      state.seconds = 0;
+      timerText.textContent = '00:00';
+      clearInterval(state.timerId);
+      state.timerId = setInterval(() => {
+        state.seconds++;
+        timerText.textContent = formatTime(state.seconds);
+      }, 1000);
+    }
+
+    function stopTimer() {
+      clearInterval(state.timerId);
+    }
+
+    function drawIdleWave() {
+      cancelAnimationFrame(state.rafId);
+      ctx.fillStyle = '#0f172a';
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+      ctx.strokeStyle = 'rgba(96, 165, 250, 0.5)';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      const mid = canvas.height / 2;
+      for (let x = 0; x < canvas.width; x++) {
+        const y = mid + Math.sin(x * 0.025) * 4;
+        x === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+      }
+      ctx.stroke();
+    }
+
+    function startVisualizer(stream) {
+      try {
+        state.audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        const src = state.audioCtx.createMediaStreamSource(stream);
+        state.analyser = state.audioCtx.createAnalyser();
+        state.analyser.fftSize = 256;
+        src.connect(state.analyser);
+        const bufLen = state.analyser.frequencyBinCount;
+        const data = new Uint8Array(bufLen);
+        const draw = () => {
+          state.rafId = requestAnimationFrame(draw);
+          state.analyser.getByteTimeDomainData(data);
+          ctx.fillStyle = '#0f172a';
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.strokeStyle = '#38bdf8';
+          ctx.lineWidth = 2.5;
+          ctx.beginPath();
+          const slice = canvas.width / bufLen;
+          let x = 0;
+          for (let i = 0; i < bufLen; i++) {
+            const v = data[i] / 128.0;
+            const y = (v * canvas.height) / 2;
+            i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
+            x += slice;
+          }
+          ctx.lineTo(canvas.width, canvas.height / 2);
+          ctx.stroke();
+        };
+        draw();
+      } catch (_) {}
+    }
+
+    function stopStream() {
+      if (state.stream) {
+        state.stream.getTracks().forEach((t) => t.stop());
+        state.stream = null;
+      }
+      if (state.audioCtx) {
+        state.audioCtx.close().catch(() => {});
+        state.audioCtx = null;
+      }
+      drawIdleWave();
+    }
+
+    function syncEngineUI() {
+      const lang = langSelect.value;
+      if (lang === 'shn' || lang === 'auto') {
+        modeSelect.value = 'api';
+      }
+      if (modeSelect.value === 'api') {
+        engineTag.textContent = 'Engine: AI Backend API';
+        micHint.textContent = 'กดปุ่มไมค์เพื่ออัดเสียง ระบบจะส่งไปถอดข้อความอัตโนมัติเมื่อกดหยุด';
+      } else {
+        engineTag.textContent = 'Engine: Web Speech API (Real-time)';
+        micHint.textContent = 'กดปุ่มไมค์แล้วพูด ข้อความจะขึ้นทันทีแบบเรียลไทม์';
+      }
+    }
+
+    langSelect.onchange = () => {
+      if (state.isRecording) stopActive();
+      syncEngineUI();
+      showError('');
+    };
+
+    modeSelect.onchange = () => {
+      if (state.isRecording) stopActive();
+      if ((langSelect.value === 'shn' || langSelect.value === 'auto') && modeSelect.value === 'realtime') {
+        modeSelect.value = 'api';
+        showToast('ภาษาไทใหญ่และโหมด Auto ต้องใช้ AI Server API');
+      }
+      syncEngineUI();
+      showError('');
+    };
+
+    micBtn.onclick = () => {
+      if (state.isRecording) stopActive();
+      else startActive();
+    };
+
+    function startActive() {
+      showError('');
+      if (modeSelect.value === 'api') startApiRecording();
+      else startRealtimeSpeech();
+    }
+
+    function stopActive() {
+      if (modeSelect.value === 'api') stopApiRecording();
+      else stopRealtimeSpeech();
+    }
+
+    function startRealtimeSpeech() {
+      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+      if (!SR) {
+        showError('เบราว์เซอร์นี้ไม่รองรับ Web Speech API กรุณาเปลี่ยนไปใช้โหมด AI Server API หรือเปิดใน Google Chrome');
+        return;
+      }
+      const recognition = new SR();
+      state.recognition = recognition;
+      recognition.continuous = true;
+      recognition.interimResults = true;
+      recognition.lang = SPEECH_LANG_MAP[langSelect.value] || 'th-TH';
 
       recognition.onstart = () => {
-        isRecording = true;
-        vpMicBtn.classList.add('recording');
-        vpStatus.textContent = 'กำลังฟังเสียง... พูดได้เลย';
+        state.isRecording = true;
+        micBtn.classList.add('recording');
+        setStatus('กำลังฟังเสียง...', 'recording');
+        vizLabel.textContent = 'กำลังรับเสียงพูดแบบเรียลไทม์';
+        startTimer();
       };
 
       recognition.onresult = (e) => {
-        const text = e.results[0][0].transcript;
-        insertText(text + ' ');
-        vpStatus.textContent = 'พิมพ์ข้อความเรียบร้อยแล้ว';
+        let inter = '';
+        let fin = '';
+        for (let i = e.resultIndex; i < e.results.length; i++) {
+          const text = e.results[i][0].transcript;
+          if (e.results[i].isFinal) fin += text + ' ';
+          else inter += text;
+        }
+        if (fin) {
+          output.value += fin;
+          updateCharCount();
+        }
+        interim.textContent = inter;
       };
 
       recognition.onerror = (e) => {
-        vpStatus.textContent = 'ผิดพลาด: ' + e.error;
-        stopVoice();
+        showError('เกิดข้อผิดพลาด: ' + e.error + (e.error === 'not-allowed' ? ' (กรุณาอนุญาตการใช้ไมโครโฟน)' : ''));
+        stopRealtimeSpeech();
       };
 
       recognition.onend = () => {
-        isRecording = false;
-        vpMicBtn.classList.remove('recording');
+        if (state.isRecording) {
+          state.isRecording = false;
+          micBtn.classList.remove('recording');
+          stopTimer();
+          interim.textContent = '';
+          setStatus('พร้อมใช้งาน');
+          vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
+        }
       };
 
-      recognition.start();
+      try { recognition.start(); }
+      catch (err) { showError('เริ่มรับเสียงไม่ได้: ' + err.message); }
     }
 
-    async function startShanApiRecord() {
-      if (!apiUrl) {
-        vpStatus.textContent = 'กรุณากด ✦ เพื่อใส่ API URL หรือลองโหมดจำลอง';
-        return;
+    function stopRealtimeSpeech() {
+      state.isRecording = false;
+      micBtn.classList.remove('recording');
+      stopTimer();
+      interim.textContent = '';
+      if (state.recognition) {
+        try { state.recognition.stop(); } catch (_) {}
       }
+      setStatus('พร้อมใช้งาน');
+      vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
+    }
+
+    async function startApiRecording() {
       try {
         const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-        audioChunks = [];
-        mediaRecorder = new MediaRecorder(stream);
-        mediaRecorder.ondataavailable = (e) => {
-          if (e.data.size > 0) audioChunks.push(e.data);
+        state.stream = stream;
+        state.audioChunks = [];
+        const mime = MediaRecorder.isTypeSupported('audio/webm;codecs=opus')
+          ? 'audio/webm;codecs=opus'
+          : (MediaRecorder.isTypeSupported('audio/mp4') ? 'audio/mp4' : '');
+        const recorder = mime ? new MediaRecorder(stream, { mimeType: mime }) : new MediaRecorder(stream);
+        state.mediaRecorder = recorder;
+
+        recorder.ondataavailable = (e) => {
+          if (e.data.size > 0) state.audioChunks.push(e.data);
         };
-        mediaRecorder.onstop = async () => {
-          stream.getTracks().forEach((t) => t.stop());
-          const blob = new Blob(audioChunks, { type: mediaRecorder.mimeType || 'audio/webm' });
-          vpStatus.textContent = 'กำลังแปลงเสียงภาษาไทใหญ่...';
-          try {
-            const fd = new FormData();
-            fd.append('file', blob, 'voice.webm');
-            fd.append('language', 'shn');
-            const res = await fetch(apiUrl, { method: 'POST', body: fd });
-            const data = await res.json();
-            if (!res.ok) throw new Error(data.detail || 'API Error');
-            insertText((data.text || '').trim() + ' ');
-            vpStatus.textContent = 'แปลงเสียงเสร็จสิ้น';
-          } catch (err) {
-            vpStatus.textContent = 'API ผิดพลาด: ' + err.message;
-          }
+
+        recorder.onstop = async () => {
+          const finalMime = recorder.mimeType || 'audio/webm';
+          state.audioBlob = new Blob(state.audioChunks, { type: finalMime });
+          if (state.audioUrl) URL.revokeObjectURL(state.audioUrl);
+          state.audioUrl = URL.createObjectURL(state.audioBlob);
+          audioPlayer.src = state.audioUrl;
+          audioPlayer.style.display = 'block';
+          sendApiBtn.disabled = false;
+          downloadAudioBtn.disabled = false;
+          stopStream();
+          await transcribeViaApi(state.audioBlob);
         };
-        mediaRecorder.start();
-        isRecording = true;
-        vpMicBtn.classList.add('recording');
-        vpStatus.textContent = 'กำลังอัดเสียงไทใหญ่... กดอีกครั้งเมื่อจบ';
+
+        recorder.start();
+        state.isRecording = true;
+        micBtn.classList.add('recording');
+        setStatus('กำลังบันทึกเสียง...', 'recording');
+        vizLabel.textContent = 'กำลังบันทึกเสียง กดปุ่มเดิมเมื่อพูดจบ';
+        startTimer();
+        startVisualizer(stream);
       } catch (err) {
-        vpStatus.textContent = 'เปิดไมค์ไม่ได้: ' + err.message;
+        showError('เปิดไมโครโฟนไม่ได้: ' + err.message + ' (ตรวจสอบการอนุญาตไมค์ในเบราว์เซอร์)');
       }
     }
 
-    // Modal ตั้งค่า
-    el('openSettingsBtn').onclick = () => {
-      el('apiUrlInput').value = apiUrl;
-      el('settingsModal').classList.add('open');
-    };
-    el('closeModalBtn').onclick = () => el('settingsModal').classList.remove('open');
-    el('saveModalBtn').onclick = () => {
-      apiUrl = el('apiUrlInput').value.trim();
-      localStorage.setItem('kb_shan_api_url', apiUrl);
-      updateModeHint();
-      el('settingsModal').classList.remove('open');
-      vpStatus.textContent = apiUrl ? 'บันทึก API URL แล้ว' : 'กดไมค์แล้วพูดได้เลย';
-    };
-    el('mockShanBtn').onclick = () => {
-      insertText('မိူဝ်ႈၼႆႉဢၢၵၢတ်ႇၵတ်းတႄႉတႄႉ ');
-      vpStatus.textContent = 'แทรกข้อความจำลองภาษาไทใหญ่แล้ว';
-      el('settingsModal').classList.remove('open');
+    function stopApiRecording() {
+      state.isRecording = false;
+      micBtn.classList.remove('recording');
+      stopTimer();
+      if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
+        state.mediaRecorder.stop();
+      }
+    }
+
+    async function transcribeViaApi(blob) {
+      const apiLang = langSelect.value;
+      const fd = new FormData();
+      fd.append('file', blob, blob.name || 'recording.webm');
+      fd.append('language', apiLang);
+
+      micBtn.disabled = true;
+      sendApiBtn.disabled = true;
+      setStatus('กำลังถอดเสียงด้วย AI...', 'busy');
+      vizLabel.textContent = 'กำลังส่งไฟล์เสียงไปประมวลผล';
+      showError('');
+
+      try {
+        const res = await fetch(state.apiUrl, { method: 'POST', body: fd });
+        const data = await res.json();
+        if (!res.ok) throw new Error(data.detail || 'API Error');
+        const text = (data.text || '').trim();
+        if (text) {
+          output.value = output.value.trim() ? `${output.value.trim()} ${text}` : text;
+          updateCharCount();
+        }
+        detectedInfo.textContent = `โมเดล: ${data.model || 'AI'} • ภาษา: ${data.detected || data.language || apiLang}`;
+        setStatus('ถอดเสียงเรียบร้อยแล้ว');
+        vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
+        showToast('ถอดเสียงสำเร็จ');
+      } catch (err) {
+        showError('เชื่อมต่อ API ไม่สำเร็จ: ' + err.message + ' — หากปิด Google Colab ไปแล้ว ให้เปิดใหม่และอัปเดตลิงก์ในเมนู "ตั้งค่า API"');
+        setStatus('เชื่อมต่อ API ไม่สำเร็จ', 'busy');
+      } finally {
+        micBtn.disabled = false;
+        sendApiBtn.disabled = !state.audioBlob;
+      }
+    }
+
+    sendApiBtn.onclick = () => {
+      if (state.audioBlob) transcribeViaApi(state.audioBlob);
     };
 
-    renderKeyboard();
-    updateModeHint();
+    el('audioFileInput').onchange = async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      state.audioBlob = file;
+      if (state.audioUrl) URL.revokeObjectURL(state.audioUrl);
+      state.audioUrl = URL.createObjectURL(file);
+      audioPlayer.src = state.audioUrl;
+      audioPlayer.style.display = 'block';
+      sendApiBtn.disabled = false;
+      downloadAudioBtn.disabled = false;
+      showToast(`โหลดไฟล์ ${file.name}`);
+      await transcribeViaApi(file);
+    };
+
+    downloadAudioBtn.onclick = () => {
+      if (!state.audioUrl) return;
+      const a = document.createElement('a');
+      a.href = state.audioUrl;
+      a.download = 'voice-recording.webm';
+      a.click();
+    };
+
+    // Font Upload
+    el('fontUpload').onchange = async (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      try {
+        const buf = await file.arrayBuffer();
+        const font = new FontFace('CustomFont', buf);
+        await font.load();
+        document.fonts.add(font);
+        el('fontStatus').textContent = `ใช้งานฟอนต์: ${file.name}`;
+        showToast(`โหลดฟอนต์ ${file.name} แล้ว`);
+      } catch (err) {
+        showError('โหลดฟอนต์ไม่สำเร็จ: ' + err.message);
+      }
+    };
+
+    // Output Actions
+    output.oninput = updateCharCount;
+    el('appendSpaceBtn').onclick = () => {
+      output.value += ' ';
+      output.focus();
+      updateCharCount();
+    };
+    el('copyBtn').onclick = async () => {
+      if (!output.value.trim()) return;
+      await navigator.clipboard.writeText(output.value);
+      showToast('คัดลอกข้อความเรียบร้อยแล้ว');
+    };
+    el('downloadTxtBtn').onclick = () => {
+      if (!output.value.trim()) return;
+      const blob = new Blob([output.value], { type: 'text/plain;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `transcript-${Date.now()}.txt`;
+      a.click();
+      URL.revokeObjectURL(url);
+    };
+    el('clearBtn').onclick = () => {
+      output.value = '';
+      interim.textContent = '';
+      detectedInfo.textContent = 'ยังไม่มีข้อมูลการถอดเสียง';
+      updateCharCount();
+    };
+
+    // History
+    function renderHistory() {
+      const box = el('historyList');
+      if (!state.history.length) {
+        box.innerHTML = '<div style="color:var(--muted);font-size:0.88rem;">ยังไม่มีประวัติการถอดเสียง</div>';
+        return;
+      }
+      box.innerHTML = state.history.map((item, idx) => `
+        <div class="history-item">
+          <div class="history-text">
+            <div>${item.text.replace(/</g, '<').replace(/>/g, '>')}</div>
+            <div class="history-meta">${item.lang} • ${item.time}</div>
+          </div>
+          <button class="icon-btn" type="button" onclick="copyHistory(${idx})">คัดลอก</button>
+        </div>
+      `).join('');
+    }
+    window.copyHistory = async (idx) => {
+      await navigator.clipboard.writeText(state.history[idx].text);
+      showToast('คัดลอกประวัติแล้ว');
+    };
+    el('saveHistoryBtn').onclick = () => {
+      const text = output.value.trim();
+      if (!text) return;
+      state.history.unshift({
+        text,
+        lang: langSelect.options[langSelect.selectedIndex].text,
+        time: new Date().toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' }),
+      });
+      state.history = state.history.slice(0, 20);
+      localStorage.setItem('shan_stt_history', JSON.stringify(state.history));
+      renderHistory();
+      showToast('บันทึกประวัติเรียบร้อย');
+    };
+    el('clearHistoryBtn').onclick = () => {
+      state.history = [];
+      localStorage.removeItem('shan_stt_history');
+      renderHistory();
+    };
+
+    // Theme
+    const savedTheme = localStorage.getItem('shan_stt_theme') || 'light';
+    document.documentElement.setAttribute('data-theme', savedTheme);
+    el('themeBtn').textContent = savedTheme === 'dark' ? '☀️ ธีม' : '🌙 ธีม';
+    el('themeBtn').onclick = () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('shan_stt_theme', next);
+      el('themeBtn').textContent = next === 'dark' ? '☀️ ธีม' : '🌙 ธีม';
+    };
+
+    // Settings Modal
+    el('openSettingsBtn').onclick = () => {
+      el('apiUrlInput').value = state.apiUrl;
+      el('settingsModal').classList.add('open');
+    };
+    el('closeSettingsBtn').onclick = () => el('settingsModal').classList.remove('open');
+    el('resetApiBtn').onclick = () => {
+      el('apiUrlInput').value = DEFAULT_API_URL;
+    };
+    el('saveSettingsBtn').onclick = () => {
+      state.apiUrl = el('apiUrlInput').value.trim() || DEFAULT_API_URL;
+      localStorage.setItem('shan_stt_api_url', state.apiUrl);
+      el('settingsModal').classList.remove('open');
+      showToast('บันทึก API URL แล้ว');
+    };
+
+    // Init
+    drawIdleWave();
+    syncEngineUI();
+    renderHistory();
+    updateCharCount();
   </script>
 </body>
 </html>
