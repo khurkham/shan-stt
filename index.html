@@ -70,8 +70,7 @@
     }
 
     :root {
-      --shan-font-primary: "A J Kunheing E-T-M 05";
-      --app-font: var(--shan-font-primary), "A J Kunheing 30", "NamTeng2017", "Padauk", "Kanit", sans-serif;
+      --app-font: "A J Kunheing E-T-M 05", "A J Kunheing 30", "NamTeng2017", "Padauk", "Kanit", sans-serif;
       --brand-grad: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
     }
 
@@ -255,37 +254,25 @@
       <!-- Left: Recorder -->
       <div class="col-lg-6">
         <div class="card app-card p-3 p-md-4">
-          <div class="row g-2 mb-3">
-            <div class="col-sm-6">
-              <label class="form-label small fw-medium text-body-secondary mb-1 shan-text" for="langSelect">
-                <i class="fa-solid fa-language me-1"></i><span data-i18n="labelLang">เลือกภาษาที่พูด</span>
-              </label>
-              <select class="form-select rounded-3 shan-text" id="langSelect">
-                <option value="shn">ภาษาไทใหญ่ (ၵႂၢမ်းတႆး)</option>
-                <option value="auto" data-i18n="optAuto">Auto (ตรวจจับอัตโนมัติ)</option>
-                <option value="th">ภาษาไทย (Thai)</option>
-                <option value="en">English</option>
-                <option value="my">မြန်မာ (Burmese)</option>
-                <option value="zh">中文 (Chinese)</option>
-                <option value="ja">日本語 (Japanese)</option>
-              </select>
-            </div>
-            <div class="col-sm-6">
-              <label class="form-label small fw-medium text-body-secondary mb-1 shan-text" for="modeSelect">
-                <i class="fa-solid fa-microchip me-1"></i><span data-i18n="labelMode">โหมดประมวลผล</span>
-              </label>
-              <select class="form-select rounded-3 shan-text" id="modeSelect">
-                <option value="api" data-i18n="optModeApi">AI Server (แม่นยำ / ไทใหญ่)</option>
-                <option value="realtime" data-i18n="optModeRt">Real-time เบราว์เซอร์ (เร็ว)</option>
-              </select>
-            </div>
+          <div class="mb-3">
+            <label class="form-label small fw-medium text-body-secondary mb-1 shan-text" for="langSelect">
+              <i class="fa-solid fa-language me-1"></i><span data-i18n="labelLang">เลือกภาษาที่พูด</span>
+            </label>
+            <select class="form-select rounded-3 shan-text" id="langSelect">
+              <option value="shn">ภาษาไทใหญ่ (ၵႂၢမ်းတႆး)</option>
+              <option value="auto" data-i18n="optAuto">Auto (ตรวจจับอัตโนมัติ)</option>
+              <option value="th">ภาษาไทย (Thai)</option>
+              <option value="en">English</option>
+              <option value="my">မြန်မာ (Burmese)</option>
+              <option value="zh">中文 (Chinese)</option>
+              <option value="ja">日本語 (Japanese)</option>
+            </select>
           </div>
 
-          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+          <div class="d-flex justify-content-between align-items-center mb-2">
             <span class="badge rounded-pill text-bg-success-subtle text-success-emphasis px-3 py-2 fw-medium shan-text" id="statusPill">
               <i class="fa-solid fa-circle fa-2xs me-1"></i><span id="statusText">พร้อมใช้งาน</span>
             </span>
-            <small class="text-body-secondary" id="engineTag">Engine: AI Server API</small>
           </div>
 
           <div class="viz-box mb-3">
@@ -300,8 +287,8 @@
             <button id="micBtn" type="button" aria-label="Record">
               <i class="fa-solid fa-microphone" id="micIcon"></i>
             </button>
-            <div class="text-body-secondary small text-center mt-3 shan-text" id="micHint">
-              กดปุ่มไมโครโฟนเพื่อเริ่มพูด แล้วกดอีกครั้งเมื่อพูดจบ
+            <div class="text-body-secondary small text-center mt-3 shan-text" id="micHint" data-i18n="hintApi">
+              กดปุ่มไมโครโฟนเพื่ออัดเสียง ระบบจะถอดข้อความอัตโนมัติเมื่อกดหยุด
             </div>
           </div>
 
@@ -326,23 +313,6 @@
 
           <audio id="audioPlayer" controls class="w-100 mt-3 d-none"></audio>
           <div class="alert alert-danger py-2 px-3 small rounded-3 mt-3 mb-0 d-none shan-text" id="errorAlert" role="alert"></div>
-
-          <!-- Font Selector + Upload -->
-          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3 px-3 py-2 rounded-3 border border-dashed bg-body-tertiary small">
-            <div class="d-flex align-items-center gap-2 flex-grow-1" style="min-width: 180px;">
-              <i class="fa-solid fa-font text-primary"></i>
-              <select class="form-select form-select-sm rounded-2 border-0 bg-transparent py-0 shadow-none" id="fontSelect" aria-label="Shan font">
-                <option value="A J Kunheing E-T-M 05">A J Kunheing E-T-M 05</option>
-                <option value="A J Kunheing 30">A J Kunheing 30</option>
-                <option value="NamTeng2017">NamTeng2017</option>
-                <option value="Padauk">Padauk</option>
-              </select>
-            </div>
-            <label for="fontUpload" class="text-primary fw-medium mb-0 shan-text" style="cursor:pointer;">
-              <i class="fa-solid fa-upload me-1"></i><span data-i18n="btnFont">อัปโหลด .ttf</span>
-            </label>
-            <input type="file" id="fontUpload" accept=".ttf,.otf,.woff,.woff2" hidden />
-          </div>
         </div>
       </div>
 
@@ -366,7 +336,6 @@
             </div>
           </div>
 
-          <div id="interim" class="small text-body-secondary fst-italic shan-text" style="min-height:20px;" aria-live="polite"></div>
           <textarea class="form-control rounded-3" id="output" placeholder="ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง"></textarea>
 
           <div class="d-flex justify-content-between small text-body-secondary mt-2 mb-3">
@@ -464,12 +433,8 @@
         heroDesc: 'พูดเป็นภาษาไทใหญ่ (ၵႂၢမ်းတႆး), ไทย, อังกฤษ, พม่า, จีน หรือญี่ปุ่น ให้ AI พิมพ์ออกมาเป็นข้อความทันที ใช้งานฟรีทุกอุปกรณ์',
         labelLang: 'เลือกภาษาที่พูด',
         optAuto: 'Auto (ตรวจจับอัตโนมัติ)',
-        labelMode: 'โหมดประมวลผล',
-        optModeApi: 'AI Server (แม่นยำ / ไทใหญ่)',
-        optModeRt: 'Real-time เบราว์เซอร์ (เร็ว)',
         statusReady: 'พร้อมใช้งาน',
         statusRec: 'กำลังบันทึกเสียง...',
-        statusListen: 'กำลังฟังเสียง...',
         statusBusy: 'กำลังถอดเสียงด้วย AI...',
         statusDone: 'ถอดเสียงเรียบร้อยแล้ว',
         statusErr: 'เชื่อมต่อ API ไม่สำเร็จ',
@@ -477,11 +442,9 @@
         vizRec: 'กำลังรับเสียงพูด กดปุ่มเดิมเมื่อพูดจบ',
         vizBusy: 'กำลังส่งไฟล์เสียงไปประมวลผล',
         hintApi: 'กดปุ่มไมโครโฟนเพื่ออัดเสียง ระบบจะถอดข้อความอัตโนมัติเมื่อกดหยุด',
-        hintRt: 'กดปุ่มไมโครโฟนแล้วพูด ข้อความจะขึ้นทันทีแบบเรียลไทม์',
         btnUpload: 'อัปโหลด',
         btnRetry: 'ถอดซ้ำ',
         btnDlAudio: 'โหลดเสียง',
-        btnFont: 'อัปโหลด .ttf',
         outputTitle: 'ผลลัพธ์ข้อความ',
         outputPlaceholder: 'ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง',
         btnCopy: 'คัดลอก',
@@ -502,10 +465,8 @@
         toastCopied: 'คัดลอกข้อความเรียบร้อยแล้ว',
         toastSaved: 'บันทึกลงประวัติแล้ว',
         toastDone: 'ถอดเสียงสำเร็จ',
-        toastApiOnly: 'ภาษาไทใหญ่และโหมด Auto ใช้ผ่าน AI Server API',
         errApi: 'เชื่อมต่อ API ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง',
         errMic: 'เปิดไมโครโฟนไม่ได้ กรุณาอนุญาตการใช้ไมค์ในเบราว์เซอร์',
-        errNoSr: 'เบราว์เซอร์นี้ไม่รองรับ Real-time กรุณาใช้โหมด AI Server หรือเปิดใน Google Chrome',
       },
       shn: {
         brandTitle: 'Shan AI Voice to Text',
@@ -515,12 +476,8 @@
         heroDesc: 'လၢတ်ႈၵႂၢမ်းတႆး၊ ၵႂၢမ်းထႆး၊ ဢိင်းၵလဵတ်ႈ၊ မၢၼ်ႈ၊ ၶႄႇ ဢမ်ႇၼၼ် ၵျႃႇပၢၼ်ႇ ႁႂ်ႈ AI တႅမ်ႈဢွၵ်ႇပဵၼ်လိၵ်ႈၵမ်းလဵဝ် ၸႂ်ႉလႆႈလၢႆလၢႆ',
         labelLang: 'လိူၵ်ႈၽႃႇသႃႇ ဢၼ်တေလၢတ်ႈ',
         optAuto: 'Auto (ႁႃၽႃႇသႃႇ ႁင်းမၼ်း)',
-        labelMode: 'လၢႆးႁဵတ်းၵၢၼ်',
-        optModeApi: 'AI Server (မႅၼ်ႈယမ် / ၵႂၢမ်းတႆး)',
-        optModeRt: 'Real-time ၼႂ်းပရၢဝ်ႇသႃႇ (ဝႆး)',
         statusReady: 'တူဝ်ႈတၼ်းယဝ်ႉ',
         statusRec: 'တိုၵ်ႉဢတ်းသဵင်...',
-        statusListen: 'တိုၵ်ႉထွမ်ႇသဵင်...',
         statusBusy: 'AI တိုၵ်ႉပိၼ်ႇသဵင်...',
         statusDone: 'ပိၼ်ႇသဵင်ယဝ်ႉတူဝ်ႈယဝ်ႉ',
         statusErr: 'ၵပ်းသိုပ်ႇ API ဢမ်ႇလႆႈ',
@@ -528,11 +485,9 @@
         vizRec: 'တိုၵ်ႉႁပ်ႉသဵင်လၢတ်ႈ လၢတ်ႈယဝ်ႉတဵၵ်းထႅင်ႈၵမ်းၼိုင်ႈ',
         vizBusy: 'တိုၵ်ႉသူင်ႇၾၢႆႇသဵင်ၵႂႃႇပိၼ်ႇ',
         hintApi: 'တဵၵ်းမႆႉသေလၢတ်ႈ ပေႃးၵိုတ်းယဝ်ႉ တေပိၼ်ႇပဵၼ်လိၵ်ႈႁင်းမၼ်း',
-        hintRt: 'တဵၵ်းမႆႉသေလၢတ်ႈ လိၵ်ႈတေဢွၵ်ႇမႃးၵမ်းလဵဝ်',
         btnUpload: 'ဢၢပ်ႉလူတ်ႇ',
         btnRetry: 'ပိၼ်ႇၶိုၼ်း',
         btnDlAudio: 'လူတ်ႇသဵင်',
-        btnFont: 'ဢၢပ်ႉလူတ်ႇ .ttf',
         outputTitle: 'လိၵ်ႈဢၼ်ပိၼ်ႇလႆႈ',
         outputPlaceholder: 'လိၵ်ႈဢၼ်ပိၼ်ႇလႆႈ တေဢွၵ်ႇမႃးတီႈၼႆႈ... မႄးလႆႈၵမ်းသိုဝ်ႈ',
         btnCopy: 'ၵူတ်းၵူး',
@@ -553,10 +508,8 @@
         toastCopied: 'ၵူတ်းၵူးလိၵ်ႈယဝ်ႉတူဝ်ႈ',
         toastSaved: 'သိမ်းပိုၼ်းယဝ်ႉတူဝ်ႈ',
         toastDone: 'ပိၼ်ႇသဵင်ဢွင်ႇမၢၼ်',
-        toastApiOnly: 'ၵႂၢမ်းတႆး လႄႈ Auto တေႃႉၸႂ်ႉ AI Server API',
         errApi: 'ၵပ်းသိုပ်ႇ API ဢမ်ႇလႆႈ ၶႅၼ်းတေႃႈလွင်းထႅင်ႈၵမ်းၼိုင်ႈ',
         errMic: 'ပိုတ်ႇမႆႉဢမ်ႇလႆႈ ၶႅၼ်းတေႃႈပၼ်ၶႂၢင်ႉၼႂ်းပရၢဝ်ႇသႃႇ',
-        errNoSr: 'ပရၢဝ်ႇသႃႇၼႆႉ ဢမ်ႇၵမ်ႉထႅမ် Real-time ၸႂ်ႉ AI Server ဢမ်ႇၼၼ် Google Chrome',
       },
       en: {
         brandTitle: 'Shan AI Voice to Text',
@@ -566,12 +519,8 @@
         heroDesc: 'Speak in Shan (ၵႂၢမ်းတႆး), Thai, English, Burmese, Chinese, or Japanese and convert speech into text instantly across all devices.',
         labelLang: 'Speaking Language',
         optAuto: 'Auto (Detect Language)',
-        labelMode: 'Processing Mode',
-        optModeApi: 'AI Server (Accurate / Shan)',
-        optModeRt: 'Browser Real-time (Fast)',
         statusReady: 'Ready',
         statusRec: 'Recording...',
-        statusListen: 'Listening...',
         statusBusy: 'Transcribing with AI...',
         statusDone: 'Transcription complete',
         statusErr: 'API connection failed',
@@ -579,11 +528,9 @@
         vizRec: 'Recording... tap again when done',
         vizBusy: 'Sending audio for transcription',
         hintApi: 'Tap the microphone to record. Audio is transcribed automatically when stopped.',
-        hintRt: 'Tap the microphone and speak to see text appear in real time.',
         btnUpload: 'Upload',
         btnRetry: 'Retry',
         btnDlAudio: 'Save Audio',
-        btnFont: 'Load .ttf',
         outputTitle: 'Transcribed Text',
         outputPlaceholder: 'Your transcribed text will appear here... Feel free to edit directly.',
         btnCopy: 'Copy',
@@ -604,28 +551,14 @@
         toastCopied: 'Copied to clipboard',
         toastSaved: 'Saved to history',
         toastDone: 'Transcription complete',
-        toastApiOnly: 'Shan and Auto mode require AI Server API',
         errApi: 'Could not reach the API server. Please try again later.',
         errMic: 'Microphone access denied. Please allow permission in your browser.',
-        errNoSr: 'Real-time speech is not supported in this browser. Use AI Server mode or Google Chrome.',
       },
-    };
-
-    const SPEECH_LANG_MAP = {
-      th: 'th-TH',
-      en: 'en-US',
-      my: 'my-MM',
-      zh: 'zh-CN',
-      ja: 'ja-JP',
-      auto: 'th-TH',
-      shn: 'th-TH',
     };
 
     const state = {
       uiLang: localStorage.getItem('shan_ui_lang') || 'th',
-      shanFont: localStorage.getItem('shan_font_name') || 'A J Kunheing E-T-M 05',
       isRecording: false,
-      recognition: null,
       mediaRecorder: null,
       audioChunks: [],
       audioBlob: null,
@@ -644,22 +577,17 @@
     const t = (key) => (I18N[state.uiLang] && I18N[state.uiLang][key]) || I18N.th[key] || key;
 
     const langSelect = el('langSelect');
-    const modeSelect = el('modeSelect');
-    const fontSelect = el('fontSelect');
     const statusPill = el('statusPill');
     const statusText = el('statusText');
-    const engineTag = el('engineTag');
     const timerText = el('timerText');
     const vizLabel = el('vizLabel');
     const micBtn = el('micBtn');
     const micIcon = el('micIcon');
-    const micHint = el('micHint');
     const sendApiBtn = el('sendApiBtn');
     const downloadAudioBtn = el('downloadAudioBtn');
     const audioPlayer = el('audioPlayer');
     const errorAlert = el('errorAlert');
     const output = el('output');
-    const interim = el('interim');
     const charCount = el('charCount');
     const detectedInfo = el('detectedInfo');
     const canvas = el('visualizer');
@@ -670,19 +598,6 @@
       el('toastMsg').textContent = msg;
       toastInstance.show();
     }
-
-    function applyShanFont(fontName) {
-      state.shanFont = fontName;
-      document.documentElement.style.setProperty('--shan-font-primary', `"${fontName}"`);
-      if (fontName !== 'CustomFont') {
-        localStorage.setItem('shan_font_name', fontName);
-      }
-      if ([...fontSelect.options].some((opt) => opt.value === fontName)) {
-        fontSelect.value = fontName;
-      }
-    }
-
-    fontSelect.onchange = () => applyShanFont(fontSelect.value);
 
     function applyUILang(lang) {
       state.uiLang = lang;
@@ -702,7 +617,6 @@
       output.placeholder = t('outputPlaceholder');
       statusText.textContent = t(state.statusKey);
       vizLabel.textContent = state.isRecording ? t('vizRec') : t('vizReady');
-      syncEngineUI();
       updateCharCount();
       renderHistory();
     }
@@ -819,113 +733,10 @@
       micIcon.className = active ? 'fa-solid fa-stop' : 'fa-solid fa-microphone';
     }
 
-    function syncEngineUI() {
-      const lang = langSelect.value;
-      if (lang === 'shn' || lang === 'auto') {
-        modeSelect.value = 'api';
-      }
-      if (modeSelect.value === 'api') {
-        engineTag.textContent = 'Engine: AI Server API';
-        micHint.textContent = t('hintApi');
-      } else {
-        engineTag.textContent = 'Engine: Web Speech API';
-        micHint.textContent = t('hintRt');
-      }
-    }
+    micBtn.onclick = () => (state.isRecording ? stopRecording() : startRecording());
 
-    langSelect.onchange = () => {
-      if (state.isRecording) stopActive();
-      syncEngineUI();
+    async function startRecording() {
       showError('');
-    };
-
-    modeSelect.onchange = () => {
-      if (state.isRecording) stopActive();
-      if ((langSelect.value === 'shn' || langSelect.value === 'auto') && modeSelect.value === 'realtime') {
-        modeSelect.value = 'api';
-        showToast(t('toastApiOnly'));
-      }
-      syncEngineUI();
-      showError('');
-    };
-
-    micBtn.onclick = () => (state.isRecording ? stopActive() : startActive());
-
-    function startActive() {
-      showError('');
-      if (modeSelect.value === 'api') startApiRecording();
-      else startRealtimeSpeech();
-    }
-
-    function stopActive() {
-      if (modeSelect.value === 'api') stopApiRecording();
-      else stopRealtimeSpeech();
-    }
-
-    function startRealtimeSpeech() {
-      const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
-      if (!SR) {
-        showError(t('errNoSr'));
-        return;
-      }
-      const rec = new SR();
-      state.recognition = rec;
-      rec.continuous = true;
-      rec.interimResults = true;
-      rec.lang = SPEECH_LANG_MAP[langSelect.value] || 'th-TH';
-
-      rec.onstart = () => {
-        setMicRecordingUI(true);
-        setStatus('statusListen', 'danger');
-        vizLabel.textContent = t('vizRec');
-        startTimer();
-      };
-
-      rec.onresult = (e) => {
-        let inter = '';
-        let fin = '';
-        for (let i = e.resultIndex; i < e.results.length; i++) {
-          const txt = e.results[i][0].transcript;
-          if (e.results[i].isFinal) fin += txt + ' ';
-          else inter += txt;
-        }
-        if (fin) {
-          output.value += fin;
-          updateCharCount();
-        }
-        interim.textContent = inter;
-      };
-
-      rec.onerror = (e) => {
-        showError(e.error === 'not-allowed' ? t('errMic') : `Error: ${e.error}`);
-        stopRealtimeSpeech();
-      };
-
-      rec.onend = () => {
-        if (state.isRecording) {
-          setMicRecordingUI(false);
-          stopTimer();
-          interim.textContent = '';
-          setStatus('statusReady', 'success');
-          vizLabel.textContent = t('vizReady');
-        }
-      };
-
-      try { rec.start(); } catch (err) { showError(err.message); }
-    }
-
-    function stopRealtimeSpeech() {
-      setMicRecordingUI(false);
-      stopTimer();
-      interim.textContent = '';
-      if (state.recognition) {
-        try { state.recognition.stop(); } catch (_) {}
-      }
-      setStatus('statusReady', 'success');
-      vizLabel.textContent = t('vizReady');
-    }
-
-    async function startApiRecording() {
       try {
         const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
         state.stream = stream;
@@ -964,7 +775,7 @@
       }
     }
 
-    function stopApiRecording() {
+    function stopRecording() {
       setMicRecordingUI(false);
       stopTimer();
       if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
@@ -1030,31 +841,6 @@
       a.click();
     };
 
-    el('fontUpload').onchange = async (e) => {
-      const file = e.target.files[0];
-      if (!file) return;
-      try {
-        const buf = await file.arrayBuffer();
-        const font = new FontFace('CustomFont', buf);
-        await font.load();
-        document.fonts.add(font);
-        const existingCustom = [...fontSelect.options].find((o) => o.value === 'CustomFont');
-        if (existingCustom) {
-          existingCustom.textContent = file.name;
-        } else {
-          const opt = document.createElement('option');
-          opt.value = 'CustomFont';
-          opt.textContent = file.name;
-          fontSelect.appendChild(opt);
-        }
-        applyShanFont('CustomFont');
-        fontSelect.value = 'CustomFont';
-        showToast(file.name);
-      } catch (err) {
-        showError(err.message);
-      }
-    };
-
     output.oninput = updateCharCount;
     el('appendSpaceBtn').onclick = () => { output.value += ' '; output.focus(); updateCharCount(); };
     el('copyBtn').onclick = async () => {
@@ -1074,7 +860,6 @@
     };
     el('clearBtn').onclick = () => {
       output.value = '';
-      interim.textContent = '';
       detectedInfo.textContent = '-';
       updateCharCount();
     };
@@ -1137,7 +922,6 @@
 
     // Init
     drawIdleWave();
-    applyShanFont(state.shanFont);
     applyUILang(state.uiLang);
   </script>
 </body>
