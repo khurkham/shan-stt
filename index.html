@@ -340,7 +340,7 @@
 
           <div class="d-flex justify-content-between small text-body-secondary mt-2 mb-3">
             <span id="charCount" class="shan-text">0 ตัวอักษร</span>
-            <span id="detectedInfo">-</span>
+            <span id="detectedInfo" class="d-none"></span>
           </div>
 
           <div class="row g-2">
@@ -799,7 +799,7 @@
           output.value = output.value.trim() ? `${output.value.trim()} ${txt}` : txt;
           updateCharCount();
         }
-        detectedInfo.textContent = `${data.detected || apiLang} • ${data.model || 'AI'}`;
+        detectedInfo.textContent = ``;
         setStatus('statusDone', 'success');
         vizLabel.textContent = t('vizReady');
         showToast(t('toastDone'));
