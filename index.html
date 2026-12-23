@@ -50,19 +50,33 @@
   <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700&family=Padauk:wght@400;700&display=swap" rel="stylesheet" />
 
   <style>
+    /* Embedded Shan Fonts from Font Tai */
     @font-face {
-      font-family: 'NamTeng2017';
-      src: url('./NamTeng2017.ttf') format('truetype');
+      font-family: "A J Kunheing E-T-M 05";
+      src: url("https://fonttai.com/api/font-file-by-id/d2b05451-abf8-4fe9-9d35-9a6deb54d62a") format("truetype");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "A J Kunheing 30";
+      src: url("https://fonttai.com/api/font-file-by-id/d173974a-7232-4f21-aef0-52db1be9c7d9") format("truetype");
+      font-display: swap;
+    }
+
+    @font-face {
+      font-family: "NamTeng2017";
+      src: url("./NamTeng2017.ttf") format("truetype");
       font-display: swap;
     }
 
     :root {
-      --app-font: 'CustomFont', 'NamTeng2017', 'Padauk', 'Kanit', sans-serif;
+      --shan-font-primary: "A J Kunheing E-T-M 05";
+      --app-font: var(--shan-font-primary), "A J Kunheing 30", "NamTeng2017", "Padauk", "Kanit", sans-serif;
       --brand-grad: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
     }
 
     body {
-      font-family: 'Kanit', var(--app-font);
+      font-family: "Kanit", var(--app-font);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
@@ -163,8 +177,8 @@
 
     textarea#output {
       font-family: var(--app-font);
-      font-size: 1.15rem;
-      line-height: 1.85;
+      font-size: 1.2rem;
+      line-height: 1.9;
       min-height: 225px;
       resize: vertical;
     }
@@ -203,7 +217,7 @@
         <div class="brand-icon"><i class="fa-solid fa-microphone-lines"></i></div>
         <div class="lh-sm">
           <div class="fw-semibold fs-6" data-i18n="brandTitle">Shan AI Voice to Text</div>
-          <div class="text-body-secondary" style="font-size:0.75rem;" data-i18n="brandSub">แปลงเสียงพูดเป็นข้อความหลายภาษา</div>
+          <div class="text-body-secondary shan-text" style="font-size:0.75rem;" data-i18n="brandSub">แปลงเสียงพูดเป็นข้อความหลายภาษา</div>
         </div>
       </a>
 
@@ -227,7 +241,7 @@
   <main class="container py-4 py-md-5" style="max-width: 980px;">
     <!-- Hero -->
     <section class="text-center mx-auto mb-4" style="max-width: 720px;">
-      <h1 class="fw-bold mb-2 fs-2 fs-md-1">
+      <h1 class="fw-bold mb-2 fs-2 fs-md-1 shan-text">
         <span data-i18n="heroTitle1">แปลงเสียงพูดเป็นข้อความ</span>
         <span class="grad-text" data-i18n="heroTitle2">รองรับภาษาไทใหญ่ & หลายภาษา</span>
       </h1>
@@ -243,7 +257,7 @@
         <div class="card app-card p-3 p-md-4">
           <div class="row g-2 mb-3">
             <div class="col-sm-6">
-              <label class="form-label small fw-medium text-body-secondary mb-1" for="langSelect">
+              <label class="form-label small fw-medium text-body-secondary mb-1 shan-text" for="langSelect">
                 <i class="fa-solid fa-language me-1"></i><span data-i18n="labelLang">เลือกภาษาที่พูด</span>
               </label>
               <select class="form-select rounded-3 shan-text" id="langSelect">
@@ -257,10 +271,10 @@
               </select>
             </div>
             <div class="col-sm-6">
-              <label class="form-label small fw-medium text-body-secondary mb-1" for="modeSelect">
+              <label class="form-label small fw-medium text-body-secondary mb-1 shan-text" for="modeSelect">
                 <i class="fa-solid fa-microchip me-1"></i><span data-i18n="labelMode">โหมดประมวลผล</span>
               </label>
-              <select class="form-select rounded-3" id="modeSelect">
+              <select class="form-select rounded-3 shan-text" id="modeSelect">
                 <option value="api" data-i18n="optModeApi">AI Server (แม่นยำ / ไทใหญ่)</option>
                 <option value="realtime" data-i18n="optModeRt">Real-time เบราว์เซอร์ (เร็ว)</option>
               </select>
@@ -268,7 +282,7 @@
           </div>
 
           <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
-            <span class="badge rounded-pill text-bg-success-subtle text-success-emphasis px-3 py-2 fw-medium" id="statusPill">
+            <span class="badge rounded-pill text-bg-success-subtle text-success-emphasis px-3 py-2 fw-medium shan-text" id="statusPill">
               <i class="fa-solid fa-circle fa-2xs me-1"></i><span id="statusText">พร้อมใช้งาน</span>
             </span>
             <small class="text-body-secondary" id="engineTag">Engine: AI Server API</small>
@@ -277,7 +291,7 @@
           <div class="viz-box mb-3">
             <div class="d-flex justify-content-between small mb-1 opacity-75">
               <span id="timerText"><i class="fa-regular fa-clock me-1"></i>00:00</span>
-              <span id="vizLabel">คลื่นเสียงพร้อมรับคำพูด</span>
+              <span id="vizLabel" class="shan-text">คลื่นเสียงพร้อมรับคำพูด</span>
             </div>
             <canvas id="visualizer" width="520" height="60"></canvas>
           </div>
@@ -286,38 +300,45 @@
             <button id="micBtn" type="button" aria-label="Record">
               <i class="fa-solid fa-microphone" id="micIcon"></i>
             </button>
-            <div class="text-body-secondary small text-center mt-3" id="micHint">
+            <div class="text-body-secondary small text-center mt-3 shan-text" id="micHint">
               กดปุ่มไมโครโฟนเพื่อเริ่มพูด แล้วกดอีกครั้งเมื่อพูดจบ
             </div>
           </div>
 
           <div class="row g-2 mt-2">
             <div class="col-4">
-              <label class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" for="audioFileInput">
+              <label class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2 shan-text" for="audioFileInput">
                 <i class="fa-solid fa-folder-open me-1"></i><span data-i18n="btnUpload">อัปโหลด</span>
               </label>
               <input type="file" id="audioFileInput" accept="audio/*" hidden />
             </div>
             <div class="col-4">
-              <button class="btn btn-primary w-100 rounded-3 btn-sm py-2" id="sendApiBtn" type="button" disabled>
+              <button class="btn btn-primary w-100 rounded-3 btn-sm py-2 shan-text" id="sendApiBtn" type="button" disabled>
                 <i class="fa-solid fa-rotate-right me-1"></i><span data-i18n="btnRetry">ถอดซ้ำ</span>
               </button>
             </div>
             <div class="col-4">
-              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" id="downloadAudioBtn" type="button" disabled>
+              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2 shan-text" id="downloadAudioBtn" type="button" disabled>
                 <i class="fa-solid fa-download me-1"></i><span data-i18n="btnDlAudio">โหลดเสียง</span>
               </button>
             </div>
           </div>
 
           <audio id="audioPlayer" controls class="w-100 mt-3 d-none"></audio>
-          <div class="alert alert-danger py-2 px-3 small rounded-3 mt-3 mb-0 d-none" id="errorAlert" role="alert"></div>
+          <div class="alert alert-danger py-2 px-3 small rounded-3 mt-3 mb-0 d-none shan-text" id="errorAlert" role="alert"></div>
 
+          <!-- Font Selector + Upload -->
           <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3 px-3 py-2 rounded-3 border border-dashed bg-body-tertiary small">
-            <span class="text-body-secondary text-truncate" id="fontStatus">
-              <i class="fa-solid fa-font me-1"></i>NamTeng2017 / Padauk
-            </span>
-            <label for="fontUpload" class="text-primary fw-medium mb-0" style="cursor:pointer;">
+            <div class="d-flex align-items-center gap-2 flex-grow-1" style="min-width: 180px;">
+              <i class="fa-solid fa-font text-primary"></i>
+              <select class="form-select form-select-sm rounded-2 border-0 bg-transparent py-0 shadow-none" id="fontSelect" aria-label="Shan font">
+                <option value="A J Kunheing E-T-M 05">A J Kunheing E-T-M 05</option>
+                <option value="A J Kunheing 30">A J Kunheing 30</option>
+                <option value="NamTeng2017">NamTeng2017</option>
+                <option value="Padauk">Padauk</option>
+              </select>
+            </div>
+            <label for="fontUpload" class="text-primary fw-medium mb-0 shan-text" style="cursor:pointer;">
               <i class="fa-solid fa-upload me-1"></i><span data-i18n="btnFont">อัปโหลด .ttf</span>
             </label>
             <input type="file" id="fontUpload" accept=".ttf,.otf,.woff,.woff2" hidden />
@@ -329,17 +350,17 @@
       <div class="col-lg-6">
         <div class="card app-card p-3 p-md-4">
           <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
-            <h2 class="h6 fw-semibold mb-0">
+            <h2 class="h6 fw-semibold mb-0 shan-text">
               <i class="fa-regular fa-file-lines text-primary me-1"></i><span data-i18n="outputTitle">ผลลัพธ์ข้อความ</span>
             </h2>
             <div class="d-flex gap-1">
-              <button class="btn btn-outline-primary btn-sm rounded-3" id="copyBtn" type="button">
+              <button class="btn btn-outline-primary btn-sm rounded-3 shan-text" id="copyBtn" type="button">
                 <i class="fa-regular fa-copy me-1"></i><span data-i18n="btnCopy">คัดลอก</span>
               </button>
               <button class="btn btn-outline-secondary btn-sm rounded-3" id="downloadTxtBtn" type="button">
                 <i class="fa-solid fa-file-arrow-down me-1"></i>.txt
               </button>
-              <button class="btn btn-outline-danger btn-sm rounded-3" id="clearBtn" type="button">
+              <button class="btn btn-outline-danger btn-sm rounded-3 shan-text" id="clearBtn" type="button">
                 <i class="fa-regular fa-trash-can me-1"></i><span data-i18n="btnClear">ล้าง</span>
               </button>
             </div>
@@ -349,18 +370,18 @@
           <textarea class="form-control rounded-3" id="output" placeholder="ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง"></textarea>
 
           <div class="d-flex justify-content-between small text-body-secondary mt-2 mb-3">
-            <span id="charCount">0 ตัวอักษร</span>
+            <span id="charCount" class="shan-text">0 ตัวอักษร</span>
             <span id="detectedInfo">-</span>
           </div>
 
           <div class="row g-2">
             <div class="col-7">
-              <button class="btn btn-success w-100 rounded-3 btn-sm py-2" id="saveHistoryBtn" type="button">
+              <button class="btn btn-success w-100 rounded-3 btn-sm py-2 shan-text" id="saveHistoryBtn" type="button">
                 <i class="fa-regular fa-bookmark me-1"></i><span data-i18n="btnSaveHist">บันทึกลงประวัติ</span>
               </button>
             </div>
             <div class="col-5">
-              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" id="appendSpaceBtn" type="button">
+              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2 shan-text" id="appendSpaceBtn" type="button">
                 <i class="fa-solid fa-arrows-left-right me-1"></i><span data-i18n="btnSpace">เว้นวรรค</span>
               </button>
             </div>
@@ -372,10 +393,10 @@
     <!-- History -->
     <section class="card app-card p-3 p-md-4 mt-4">
       <div class="d-flex justify-content-between align-items-center mb-3">
-        <h2 class="h6 fw-semibold mb-0">
+        <h2 class="h6 fw-semibold mb-0 shan-text">
           <i class="fa-solid fa-clock-rotate-left text-primary me-1"></i><span data-i18n="histTitle">ประวัติการถอดเสียงล่าสุด</span>
         </h2>
-        <button class="btn btn-outline-secondary btn-sm rounded-3" id="clearHistoryBtn" type="button">
+        <button class="btn btn-outline-secondary btn-sm rounded-3 shan-text" id="clearHistoryBtn" type="button">
           <i class="fa-regular fa-trash-can me-1"></i><span data-i18n="btnClearHist">ล้างประวัติ</span>
         </button>
       </div>
@@ -387,21 +408,21 @@
       <div class="col-md-4">
         <div class="card app-card p-3 h-100">
           <div class="feature-icon bg-primary-subtle text-primary mb-2"><i class="fa-solid fa-comment-dots"></i></div>
-          <h3 class="h6 fw-semibold mb-1" data-i18n="feat1Title">รองรับภาษาไทใหญ่ (Shan)</h3>
-          <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat1Desc">ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน</p>
+          <h3 class="h6 fw-semibold mb-1 shan-text" data-i18n="feat1Title">รองรับภาษาไทใหญ่ (Shan)</h3>
+          <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat1Desc">ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมฝังฟอนต์ A J Kunheing E-T-M 05 และ A J Kunheing 30</p>
         </div>
       </div>
       <div class="col-md-4">
         <div class="card app-card p-3 h-100">
           <div class="feature-icon bg-success-subtle text-success mb-2"><i class="fa-solid fa-earth-asia"></i></div>
-          <h3 class="h6 fw-semibold mb-1" data-i18n="feat2Title">พูดได้หลายภาษาในเว็บเดียว</h3>
+          <h3 class="h6 fw-semibold mb-1 shan-text" data-i18n="feat2Title">พูดได้หลายภาษาในเว็บเดียว</h3>
           <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat2Desc">รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมด Auto พูดภาษาไหนระบบเขียนเป็นภาษานั้น</p>
         </div>
       </div>
       <div class="col-md-4">
         <div class="card app-card p-3 h-100">
           <div class="feature-icon bg-info-subtle text-info-emphasis mb-2"><i class="fa-solid fa-mobile-screen-button"></i></div>
-          <h3 class="h6 fw-semibold mb-1" data-i18n="feat3Title">ใช้งานได้ทุกอุปกรณ์</h3>
+          <h3 class="h6 fw-semibold mb-1 shan-text" data-i18n="feat3Title">ใช้งานได้ทุกอุปกรณ์</h3>
           <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat3Desc">รองรับมือถือ Android, iPhone, แท็บเล็ต และคอมพิวเตอร์ ทั้งแบบพูดสดและอัปโหลดไฟล์เสียง</p>
         </div>
       </div>
@@ -410,7 +431,7 @@
 
   <footer class="py-3 text-center small text-body-secondary">
     <div class="container">
-      <span data-i18n="footerText">© 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham</span>
+      <span class="shan-text" data-i18n="footerText">© 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham</span>
     </div>
   </footer>
 
@@ -418,7 +439,7 @@
   <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
     <div id="liveToast" class="toast align-items-center text-bg-dark border-0 rounded-pill px-2" role="status" aria-live="polite">
       <div class="d-flex">
-        <div class="toast-body small" id="toastMsg">OK</div>
+        <div class="toast-body small shan-text" id="toastMsg">OK</div>
       </div>
     </div>
   </div>
@@ -472,7 +493,7 @@
         histEmpty: 'ยังไม่มีประวัติการถอดเสียง',
         charsLabel: 'ตัวอักษร',
         feat1Title: 'รองรับภาษาไทใหญ่ (Shan)',
-        feat1Desc: 'ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน',
+        feat1Desc: 'ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมฝังฟอนต์ A J Kunheing E-T-M 05 และ A J Kunheing 30',
         feat2Title: 'พูดได้หลายภาษาในเว็บเดียว',
         feat2Desc: 'รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมด Auto พูดภาษาไหนระบบเขียนเป็นภาษานั้น',
         feat3Title: 'ใช้งานได้ทุกอุปกรณ์',
@@ -523,7 +544,7 @@
         histEmpty: 'ပႆႇမီးပိုၼ်းၵၢၼ်ပိၼ်ႇသဵင်',
         charsLabel: 'တူဝ်လိၵ်ႈ',
         feat1Title: 'ၵမ်ႉထႅမ်ၵႂၢမ်းတႆး (Shan)',
-        feat1Desc: 'ၸႂ်ႉ AI ဢၼ်သွၼ်ဝႆႉပုၼ်ႈတႃႇၵႂၢမ်းတႆး ပႃးၾွၼ်ႉ Unicode (NamTeng2017 / Padauk)',
+        feat1Desc: 'ၸႂ်ႉ AI ဢၼ်သွၼ်ဝႆႉပုၼ်ႈတႃႇၵႂၢမ်းတႆး ပႃးၾွၼ်ႉ A J Kunheing E-T-M 05 လႄႈ A J Kunheing 30',
         feat2Title: 'လၢတ်ႈလႆႈလၢႆၽႃႇသႃႇ',
         feat2Desc: 'ၵမ်ႉထႅမ် ထႆး၊ ဢိင်းၵလဵတ်ႈ၊ မၢၼ်ႈ၊ ၶႄႇ၊ ၵျႃႇပၢၼ်ႇ လႄႈ Auto',
         feat3Title: 'ၸႂ်ႉလႆႈၵူႈၶိူင်ႈ',
@@ -574,7 +595,7 @@
         histEmpty: 'No transcription history yet',
         charsLabel: 'characters',
         feat1Title: 'Shan (Tai Yai) Support',
-        feat1Desc: 'Powered by a Shan-focused AI model with Unicode font support (NamTeng2017 / Padauk).',
+        feat1Desc: 'Powered by a Shan-focused AI model with embedded A J Kunheing E-T-M 05 and A J Kunheing 30 fonts.',
         feat2Title: 'Multilingual in One Place',
         feat2Desc: 'Supports Thai, English, Burmese, Chinese, Japanese, and Auto language detection.',
         feat3Title: 'Works on All Devices',
@@ -602,6 +623,7 @@
 
     const state = {
       uiLang: localStorage.getItem('shan_ui_lang') || 'th',
+      shanFont: localStorage.getItem('shan_font_name') || 'A J Kunheing E-T-M 05',
       isRecording: false,
       recognition: null,
       mediaRecorder: null,
@@ -623,6 +645,7 @@
 
     const langSelect = el('langSelect');
     const modeSelect = el('modeSelect');
+    const fontSelect = el('fontSelect');
     const statusPill = el('statusPill');
     const statusText = el('statusText');
     const engineTag = el('engineTag');
@@ -648,6 +671,19 @@
       toastInstance.show();
     }
 
+    function applyShanFont(fontName) {
+      state.shanFont = fontName;
+      document.documentElement.style.setProperty('--shan-font-primary', `"${fontName}"`);
+      if (fontName !== 'CustomFont') {
+        localStorage.setItem('shan_font_name', fontName);
+      }
+      if ([...fontSelect.options].some((opt) => opt.value === fontName)) {
+        fontSelect.value = fontName;
+      }
+    }
+
+    fontSelect.onchange = () => applyShanFont(fontSelect.value);
+
     function applyUILang(lang) {
       state.uiLang = lang;
       localStorage.setItem('shan_ui_lang', lang);
@@ -660,8 +696,7 @@
       });
 
       document.querySelectorAll('[data-i18n]').forEach((node) => {
-        const key = node.dataset.i18n;
-        node.textContent = t(key);
+        node.textContent = t(node.dataset.i18n);
       });
 
       output.placeholder = t('outputPlaceholder');
@@ -679,7 +714,7 @@
     function setStatus(key, variant = 'success') {
       state.statusKey = key;
       statusText.textContent = t(key);
-      statusPill.className = 'badge rounded-pill px-3 py-2 fw-medium ' + (
+      statusPill.className = 'badge rounded-pill px-3 py-2 fw-medium shan-text ' + (
         variant === 'danger'
           ? 'text-bg-danger-subtle text-danger-emphasis'
           : variant === 'warning'
@@ -1003,7 +1038,17 @@
         const font = new FontFace('CustomFont', buf);
         await font.load();
         document.fonts.add(font);
-        el('fontStatus').innerHTML = `<i class="fa-solid fa-font me-1"></i>${file.name}`;
+        const existingCustom = [...fontSelect.options].find((o) => o.value === 'CustomFont');
+        if (existingCustom) {
+          existingCustom.textContent = file.name;
+        } else {
+          const opt = document.createElement('option');
+          opt.value = 'CustomFont';
+          opt.textContent = file.name;
+          fontSelect.appendChild(opt);
+        }
+        applyShanFont('CustomFont');
+        fontSelect.value = 'CustomFont';
         showToast(file.name);
       } catch (err) {
         showError(err.message);
@@ -1037,7 +1082,7 @@
     function renderHistory() {
       const box = el('historyList');
       if (!state.history.length) {
-        box.innerHTML = `<div class="text-body-secondary small">${t('histEmpty')}</div>`;
+        box.innerHTML = `<div class="text-body-secondary small shan-text">${t('histEmpty')}</div>`;
         return;
       }
       box.innerHTML = state.history.map((item, idx) => `
@@ -1092,6 +1137,7 @@
 
     // Init
     drawIdleWave();
+    applyShanFont(state.shanFont);
     applyUILang(state.uiLang);
   </script>
 </body>
