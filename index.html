@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="th" data-theme="light">
+<html lang="th" data-bs-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
@@ -8,51 +8,42 @@
   <title>Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ ไทย อังกฤษ ฟรี</title>
   <meta name="title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ ไทย อังกฤษ ฟรี" />
   <meta name="description" content="เว็บแปลงเสียงพูดเป็นข้อความ (Speech-to-Text) ฟรีด้วย AI รองรับภาษาไทใหญ่ (ၵႂၢမ်းတႆး / Shan), ภาษาไทย, อังกฤษ, พม่า, จีน และญี่ปุ่น ใช้งานได้ทั้งบนมือถือและคอมพิวเตอร์" />
-  <meta name="keywords" content="แปลงเสียงเป็นข้อความ, ภาษาไทใหญ่, Shan Voice to Text, Shan Speech to Text, ၵႂၢမ်းတႆး, พิมพ์ด้วยเสียง, ถอดเสียง AI, Khurkham, speech recognition" />
+  <meta name="keywords" content="แปลงเสียงเป็นข้อความ, ภาษาไทใหญ่, Shan Voice to Text, Shan Speech to Text, ၵႂၢမ်းတႆး, พิมพ์ด้วยเสียง, ถอดเสียง AI, Khurkham" />
   <meta name="author" content="Khurkham" />
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#2563eb" />
   <link rel="canonical" href="https://khurkham.github.io/shan-stt/" />
 
-  <!-- Favicon (SVG Data URI - ใช้งานได้ทันทีไม่ต้องมีไฟล์รูปแยก) -->
+  <!-- Favicon (SVG Data URI) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%232563eb'/%3E%3Cstop offset='100%25' stop-color='%234f46e5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Crect x='25' y='14' width='14' height='24' rx='7' fill='%23fff'/%3E%3Cpath d='M18 31a14 14 0 0 0 28 0M32 45v7M24 52h16' stroke='%23fff' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
-  <link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232563eb'/%3E%3Crect x='25' y='14' width='14' height='24' rx='7' fill='%23fff'/%3E%3Cpath d='M18 31a14 14 0 0 0 28 0M32 45v7M24 52h16' stroke='%23fff' stroke-width='4' stroke-linecap='round' fill='none'/%3E%3C/svg%3E" />
 
-  <!-- Open Graph / Facebook / LINE -->
+  <!-- Open Graph / Twitter -->
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://khurkham.github.io/shan-stt/" />
   <meta property="og:title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ ภาษาไทใหญ่ & หลายภาษา" />
-  <meta property="og:description" content="ถอดเสียงพูดเป็นข้อความด้วย AI รองรับภาษาไทใหญ่ (Shan), ไทย, อังกฤษ, พม่า, จีน และตรวจจับภาษาอัตโนมัติ ใช้งานฟรีทุกอุปกรณ์" />
-  <meta property="og:locale" content="th_TH" />
-
-  <!-- Twitter Card -->
+  <meta property="og:description" content="ถอดเสียงพูดเป็นข้อความด้วย AI รองรับภาษาไทใหญ่ (Shan), ไทย, อังกฤษ, พม่า, จีน และตรวจจับภาษาอัตโนมัติ" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Shan AI Voice to Text — แปลงเสียงพูดเป็นข้อความ" />
-  <meta name="twitter:description" content="เว็บแปลงเสียงพูดเป็นข้อความรองรับภาษาไทใหญ่ ไทย อังกฤษ พม่า จีน ใช้งานง่ายบนทุกแพลตฟอร์ม" />
 
-  <!-- Structured Data (JSON-LD) สำหรับ Google Rich Results -->
+  <!-- Structured Data (JSON-LD) -->
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "WebApplication",
       "name": "Shan AI Voice to Text",
       "url": "https://khurkham.github.io/shan-stt/",
-      "description": "เว็บแอปพลิเคชันแปลงเสียงพูดเป็นข้อความ (Speech-to-Text) รองรับภาษาไทใหญ่ (shn), ไทย, อังกฤษ, พม่า, จีน และญี่ปุ่น",
+      "description": "เว็บแอปพลิเคชันแปลงเสียงพูดเป็นข้อความ รองรับภาษาไทใหญ่ (shn), ไทย, อังกฤษ, พม่า, จีน และญี่ปุ่น",
       "applicationCategory": "UtilitiesApplication",
       "operatingSystem": "All",
       "inLanguage": ["th", "shn", "en", "my", "zh", "ja"],
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "THB"
-      },
-      "author": {
-        "@type": "Person",
-        "name": "Khurkham"
-      }
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "THB" },
+      "author": { "@type": "Person", "name": "Khurkham" }
     }
   </script>
 
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Font Awesome 6.5 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" />
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -66,285 +57,83 @@
     }
 
     :root {
-      --bg: #f4f7fb;
-      --bg-accent: radial-gradient(circle at 15% 15%, rgba(37, 99, 235, 0.08), transparent 45%),
-                   radial-gradient(circle at 85% 20%, rgba(79, 70, 229, 0.08), transparent 45%);
-      --card: #ffffff;
-      --surface: #f8fafc;
-      --text: #0f172a;
-      --muted: #64748b;
-      --border: #e2e8f0;
-      --primary: #2563eb;
-      --primary-hover: #1d4ed8;
-      --accent: #4f46e5;
-      --danger: #dc2626;
-      --success: #059669;
-      --warn: #d97706;
-      --shadow: 0 12px 36px rgba(15, 23, 42, 0.07);
-      --radius: 20px;
-      --shan-font: 'CustomFont', 'NamTeng2017', 'Padauk', 'Kanit', sans-serif;
+      --app-font: 'CustomFont', 'NamTeng2017', 'Padauk', 'Kanit', sans-serif;
+      --brand-grad: linear-gradient(135deg, #2563eb 0%, #4f46e5 100%);
     }
-
-    [data-theme="dark"] {
-      --bg: #0b1120;
-      --bg-accent: radial-gradient(circle at 15% 15%, rgba(59, 130, 246, 0.14), transparent 45%),
-                   radial-gradient(circle at 85% 20%, rgba(99, 102, 241, 0.14), transparent 45%);
-      --card: #111827;
-      --surface: #1e293b;
-      --text: #f1f5f9;
-      --muted: #94a3b8;
-      --border: #293548;
-      --shadow: 0 14px 40px rgba(0, 0, 0, 0.45);
-    }
-
-    * { box-sizing: border-box; }
-    html, body { margin: 0; padding: 0; }
 
     body {
-      font-family: 'Kanit', var(--shan-font);
-      background-color: var(--bg);
-      background-image: var(--bg-accent);
-      color: var(--text);
+      font-family: 'Kanit', var(--app-font);
       min-height: 100vh;
       display: flex;
       flex-direction: column;
-      line-height: 1.5;
-      transition: background-color 0.25s, color 0.25s;
+      background-color: #f4f7fb;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(37, 99, 235, 0.08), transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(79, 70, 229, 0.08), transparent 40%);
+      transition: background-color 0.25s ease;
     }
 
-    /* Header */
-    header.site-header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      backdrop-filter: blur(12px);
-      background: color-mix(in srgb, var(--bg) 82%, transparent);
-      border-bottom: 1px solid var(--border);
+    [data-bs-theme="dark"] body {
+      background-color: #0b1120;
+      background-image:
+        radial-gradient(circle at 12% 10%, rgba(59, 130, 246, 0.14), transparent 40%),
+        radial-gradient(circle at 88% 18%, rgba(99, 102, 241, 0.14), transparent 40%);
     }
 
-    .nav-wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
+    .shan-text {
+      font-family: var(--app-font);
     }
 
     .brand-icon {
-      width: 38px;
-      height: 38px;
+      width: 40px;
+      height: 40px;
       border-radius: 12px;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
+      background: var(--brand-grad);
       color: #fff;
       display: grid;
       place-items: center;
       font-size: 1.15rem;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
+      box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
       flex-shrink: 0;
     }
 
-    .brand-text strong {
-      display: block;
-      font-size: 1.05rem;
-      font-weight: 600;
-      line-height: 1.15;
-    }
-
-    .brand-text span {
-      font-size: 0.75rem;
-      color: var(--muted);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .icon-btn {
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-      border-radius: 12px;
-      padding: 8px 12px;
-      font-family: inherit;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      transition: 0.15s;
-    }
-    .icon-btn:hover {
-      border-color: var(--primary);
-      color: var(--primary);
-    }
-
-    /* Main Container */
-    main {
-      flex: 1;
-      width: 100%;
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 24px 20px 40px;
-      display: flex;
-      flex-direction: column;
-      gap: 20px;
-    }
-
-    .hero {
-      text-align: center;
-      max-width: 680px;
-      margin: 4px auto 0;
-    }
-
-    .hero h1 {
-      margin: 0;
-      font-size: clamp(1.6rem, 4vw, 2.3rem);
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.25;
-    }
-
-    .hero h1 .grad {
-      background: linear-gradient(135deg, var(--primary), var(--accent));
+    .grad-text {
+      background: var(--brand-grad);
       -webkit-background-clip: text;
       background-clip: text;
       color: transparent;
     }
 
-    .hero p {
-      margin: 8px 0 0;
-      color: var(--muted);
-      font-size: clamp(0.92rem, 2vw, 1.02rem);
+    .navbar-glass {
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.78);
+      border-bottom: 1px solid var(--bs-border-color);
+    }
+    [data-bs-theme="dark"] .navbar-glass {
+      background: rgba(17, 24, 39, 0.78);
     }
 
-    /* Workspace Grid */
-    .workspace {
-      display: grid;
-      grid-template-columns: 1.1fr 0.9fr;
-      gap: 20px;
-      align-items: start;
+    .app-card {
+      border: 1px solid var(--bs-border-color);
+      border-radius: 1.25rem;
+      box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+    }
+    [data-bs-theme="dark"] .app-card {
+      background-color: #111827;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
     }
 
-    @media (max-width: 820px) {
-      .workspace { grid-template-columns: 1fr; }
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 22px;
-      box-shadow: var(--shadow);
-    }
-
-    .controls-top {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-      margin-bottom: 16px;
-    }
-
-    @media (max-width: 480px) {
-      .controls-top { grid-template-columns: 1fr; }
-    }
-
-    label.lbl {
-      display: block;
-      font-size: 0.8rem;
-      font-weight: 500;
-      color: var(--muted);
-      margin-bottom: 5px;
-    }
-
-    select, input[type="url"], input[type="text"] {
-      width: 100%;
-      padding: 10px 12px;
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      background: var(--surface);
-      color: var(--text);
-      font-family: var(--shan-font);
-      font-size: 0.95rem;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-    select:focus, input:focus { border-color: var(--primary); }
-
-    /* Status Badge */
-    .status-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 12px;
-      flex-wrap: wrap;
-    }
-
-    .status-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      background: rgba(5, 150, 105, 0.12);
-      color: var(--success);
-    }
-    .status-pill.recording { background: rgba(220, 38, 38, 0.12); color: var(--danger); }
-    .status-pill.busy { background: rgba(217, 119, 6, 0.14); color: var(--warn); }
-    .status-pill .dot {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: currentColor;
-    }
-
-    .engine-tag {
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    /* Visualizer */
-    .viz-panel {
+    .viz-box {
       background: #0f172a;
-      border-radius: 16px;
-      padding: 12px 14px;
-      margin-bottom: 18px;
+      border-radius: 1rem;
+      padding: 0.75rem 1rem;
       color: #cbd5e1;
     }
-    .viz-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-      margin-bottom: 6px;
-    }
+
     canvas#visualizer {
       width: 100%;
       height: 60px;
       display: block;
-    }
-
-    /* Mic CTA */
-    .mic-center {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-      padding: 6px 0 4px;
     }
 
     #micBtn {
@@ -352,439 +141,455 @@
       height: 88px;
       border-radius: 50%;
       border: none;
-      background: linear-gradient(135deg, var(--primary), var(--accent));
+      background: var(--brand-grad);
       color: #fff;
-      font-size: 2.1rem;
-      cursor: pointer;
+      font-size: 2rem;
       display: grid;
       place-items: center;
-      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.4);
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.38);
       transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
     }
-    #micBtn:hover { transform: scale(1.05); }
-    #micBtn:active { transform: scale(0.97); }
+    #micBtn:hover:not(:disabled) { transform: scale(1.05); }
+    #micBtn:active:not(:disabled) { transform: scale(0.96); }
     #micBtn.recording {
-      background: var(--danger);
-      box-shadow: 0 0 0 12px rgba(220, 38, 38, 0.18), 0 10px 24px rgba(220, 38, 38, 0.35);
-      animation: pulse 1.2s infinite;
+      background: #dc2626;
+      box-shadow: 0 0 0 12px rgba(220, 38, 38, 0.2), 0 10px 24px rgba(220, 38, 38, 0.4);
+      animation: micPulse 1.2s infinite;
     }
-    #micBtn:disabled { opacity: 0.55; cursor: not-allowed; }
-
-    @keyframes pulse {
+    @keyframes micPulse {
       0%, 100% { transform: scale(1); }
       50% { transform: scale(1.06); }
     }
 
-    .mic-hint {
-      font-size: 0.86rem;
-      color: var(--muted);
-      text-align: center;
-    }
-
-    /* Secondary Audio Tools */
-    .tool-row {
-      display: flex;
-      gap: 8px;
-      margin-top: 16px;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      flex: 1;
-      min-width: 120px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      color: var(--text);
-      font-family: inherit;
-      font-size: 0.86rem;
-      font-weight: 500;
-      cursor: pointer;
-      text-align: center;
-      transition: 0.15s;
-    }
-    .btn:hover { border-color: var(--primary); color: var(--primary); }
-    .btn.primary {
-      background: var(--primary);
-      border-color: var(--primary);
-      color: #fff;
-    }
-    .btn.primary:hover { background: var(--primary-hover); color: #fff; }
-    .btn:disabled { opacity: 0.5; cursor: not-allowed; }
-
-    audio#audioPlayer {
-      width: 100%;
-      margin-top: 12px;
-      display: none;
-    }
-
-    .alert {
-      display: none;
-      margin-top: 12px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      font-size: 0.86rem;
-      background: rgba(220, 38, 38, 0.1);
-      color: #b91c1c;
-      border: 1px solid rgba(220, 38, 38, 0.25);
-    }
-    [data-theme="dark"] .alert { color: #fca5a5; }
-    .alert.show { display: block; }
-
-    /* Output Card */
-    .output-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 10px;
-      flex-wrap: wrap;
-    }
-    .output-head h2 {
-      margin: 0;
-      font-size: 1.05rem;
-      font-weight: 600;
-    }
-
-    #interim {
-      min-height: 20px;
-      font-size: 0.9rem;
-      color: var(--muted);
-      font-style: italic;
-      margin-bottom: 6px;
-      font-family: var(--shan-font);
-    }
-
     textarea#output {
-      width: 100%;
-      min-height: 220px;
-      padding: 14px;
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      background: var(--surface);
-      color: var(--text);
-      font-family: var(--shan-font);
+      font-family: var(--app-font);
       font-size: 1.15rem;
-      line-height: 1.8;
+      line-height: 1.85;
+      min-height: 225px;
       resize: vertical;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-    textarea#output:focus { border-color: var(--primary); }
-
-    .output-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.78rem;
-      color: var(--muted);
-      margin: 8px 0 12px;
     }
 
-    /* Font Upload Bar */
-    .font-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 10px 14px;
-      border-radius: 12px;
-      border: 1px dashed var(--border);
-      background: var(--surface);
-      margin-top: 14px;
-      font-size: 0.82rem;
-      color: var(--muted);
-      flex-wrap: wrap;
-    }
-    .font-bar label {
-      color: var(--primary);
-      font-weight: 500;
-      cursor: pointer;
-    }
-
-    /* History */
-    .history-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-top: 12px;
+    .history-scroll {
       max-height: 260px;
       overflow-y: auto;
     }
-    .history-item {
-      padding: 12px 14px;
+
+    .feature-icon {
+      width: 44px;
+      height: 44px;
       border-radius: 12px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      display: flex;
-      justify-content: space-between;
-      gap: 12px;
-      align-items: flex-start;
-    }
-    .history-text {
-      flex: 1;
-      font-family: var(--shan-font);
-      font-size: 0.98rem;
-      word-break: break-word;
-    }
-    .history-meta {
-      font-size: 0.75rem;
-      color: var(--muted);
-      margin-top: 3px;
+      display: grid;
+      place-items: center;
+      font-size: 1.2rem;
     }
 
-    /* Features (SEO Content Section) */
-    .features {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-    }
-    @media (max-width: 720px) {
-      .features { grid-template-columns: 1fr; }
-    }
-    .feature-box {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 18px;
-    }
-    .feature-box h3 {
-      margin: 6px 0 4px;
-      font-size: 0.98rem;
-    }
-    .feature-box p {
-      margin: 0;
-      font-size: 0.84rem;
-      color: var(--muted);
+    .lang-pill-group .btn {
+      font-size: 0.82rem;
+      padding: 0.3rem 0.65rem;
+      font-family: var(--app-font);
     }
 
     footer {
-      text-align: center;
-      padding: 20px;
-      font-size: 0.82rem;
-      color: var(--muted);
-      border-top: 1px solid var(--border);
-    }
-
-    /* Modal */
-    .modal-backdrop {
-      display: none;
-      position: fixed;
-      inset: 0;
-      background: rgba(15, 23, 42, 0.55);
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 50;
-    }
-    .modal-backdrop.open { display: flex; }
-    .modal {
-      width: 100%;
-      max-width: 460px;
-      background: var(--card);
-      color: var(--text);
-      border-radius: 18px;
-      padding: 22px;
-      border: 1px solid var(--border);
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
-    }
-    .modal h3 { margin: 0 0 8px; font-size: 1.1rem; }
-    .modal p { margin: 0 0 12px; font-size: 0.85rem; color: var(--muted); }
-    .modal-actions {
-      display: flex;
-      gap: 8px;
-      margin-top: 14px;
-      justify-content: flex-end;
-    }
-
-    /* Toast */
-    .toast {
-      position: fixed;
-      bottom: 20px;
-      left: 50%;
-      transform: translateX(-50%) translateY(80px);
-      background: #0f172a;
-      color: #fff;
-      padding: 10px 18px;
-      border-radius: 999px;
-      font-size: 0.88rem;
-      opacity: 0;
-      transition: 0.25s;
-      z-index: 60;
-      pointer-events: none;
-    }
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
+      border-top: 1px solid var(--bs-border-color);
+      margin-top: auto;
     }
   </style>
 </head>
 <body>
-  <header class="site-header">
-    <div class="nav-wrap">
-      <a class="brand" href="./">
-        <div class="brand-icon" aria-hidden="true">🎙️</div>
-        <div class="brand-text">
-          <strong>Shan AI Voice to Text</strong>
-          <span>แปลงเสียงพูดเป็นข้อความหลายภาษา</span>
+  <!-- Navbar -->
+  <nav class="navbar sticky-top navbar-glass py-2">
+    <div class="container" style="max-width: 980px;">
+      <a class="navbar-brand d-flex align-items-center gap-2 m-0" href="./">
+        <div class="brand-icon"><i class="fa-solid fa-microphone-lines"></i></div>
+        <div class="lh-sm">
+          <div class="fw-semibold fs-6" data-i18n="brandTitle">Shan AI Voice to Text</div>
+          <div class="text-body-secondary" style="font-size:0.75rem;" data-i18n="brandSub">แปลงเสียงพูดเป็นข้อความหลายภาษา</div>
         </div>
       </a>
-      <div class="nav-actions">
-        <button class="icon-btn" id="themeBtn" aria-label="สลับธีมมืด/สว่าง">🌙 ธีม</button>
-        <button class="icon-btn" id="openSettingsBtn" aria-label="ตั้งค่า API">⚙️ ตั้งค่า API</button>
+
+      <div class="d-flex align-items-center gap-2">
+        <!-- 3-Language UI Switcher -->
+        <div class="btn-group btn-group-sm lang-pill-group" role="group" aria-label="Website language">
+          <button type="button" class="btn btn-outline-primary ui-lang-btn" data-lang="th">ไทย</button>
+          <button type="button" class="btn btn-outline-primary ui-lang-btn" data-lang="shn">တႆး</button>
+          <button type="button" class="btn btn-outline-primary ui-lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button type="button" class="btn btn-outline-secondary btn-sm rounded-3" id="themeBtn" aria-label="Toggle theme">
+          <i class="fa-solid fa-moon"></i>
+        </button>
       </div>
     </div>
-  </header>
+  </nav>
 
-  <main>
-    <section class="hero">
-      <h1>แปลงเสียงพูดเป็นข้อความ <span class="grad">รองรับภาษาไทใหญ่ & หลายภาษา</span></h1>
-      <p>พูดเป็นภาษาไทใหญ่ (ၵႂၢမ်းတႆး), ไทย, อังกฤษ, พม่า, จีน หรือญี่ปุ่น ให้ AI พิมพ์ออกมาเป็นข้อความทันที ใช้งานฟรีบนมือถือและคอมพิวเตอร์</p>
+  <!-- Main Content -->
+  <main class="container py-4 py-md-5" style="max-width: 980px;">
+    <!-- Hero -->
+    <section class="text-center mx-auto mb-4" style="max-width: 720px;">
+      <h1 class="fw-bold mb-2 fs-2 fs-md-1">
+        <span data-i18n="heroTitle1">แปลงเสียงพูดเป็นข้อความ</span>
+        <span class="grad-text" data-i18n="heroTitle2">รองรับภาษาไทใหญ่ & หลายภาษา</span>
+      </h1>
+      <p class="text-body-secondary mb-0 shan-text" data-i18n="heroDesc">
+        พูดเป็นภาษาไทใหญ่ (ၵႂၢမ်းတႆး), ไทย, อังกฤษ, พม่า, จีน หรือญี่ปุ่น ให้ AI พิมพ์ออกมาเป็นข้อความทันที ใช้งานฟรีทุกอุปกรณ์
+      </p>
     </section>
 
-    <section class="workspace" aria-label="พื้นที่แปลงเสียงพูดเป็นข้อความ">
-      <!-- ฝั่งซ้าย: ควบคุมไมโครโฟน -->
-      <div class="card">
-        <div class="controls-top">
-          <div>
-            <label class="lbl" for="langSelect">เลือกภาษา (Language)</label>
-            <select id="langSelect">
-              <option value="shn">ภาษาไทใหญ่ (ၵႂၢမ်းတႆး - shn)</option>
-              <option value="auto">Auto (ตรวจจับภาษาอัตโนมัติ)</option>
-              <option value="th">ภาษาไทย (th)</option>
-              <option value="en">English (en)</option>
-              <option value="my">မြန်မာ / พม่า (my)</option>
-              <option value="zh">中文 / จีน (zh)</option>
-              <option value="ja">日本語 / ญี่ปุ่น (ja)</option>
-            </select>
+    <!-- Workspace -->
+    <div class="row g-4 align-items-start">
+      <!-- Left: Recorder -->
+      <div class="col-lg-6">
+        <div class="card app-card p-3 p-md-4">
+          <div class="row g-2 mb-3">
+            <div class="col-sm-6">
+              <label class="form-label small fw-medium text-body-secondary mb-1" for="langSelect">
+                <i class="fa-solid fa-language me-1"></i><span data-i18n="labelLang">เลือกภาษาที่พูด</span>
+              </label>
+              <select class="form-select rounded-3 shan-text" id="langSelect">
+                <option value="shn">ภาษาไทใหญ่ (ၵႂၢမ်းတႆး)</option>
+                <option value="auto" data-i18n="optAuto">Auto (ตรวจจับอัตโนมัติ)</option>
+                <option value="th">ภาษาไทย (Thai)</option>
+                <option value="en">English</option>
+                <option value="my">မြန်မာ (Burmese)</option>
+                <option value="zh">中文 (Chinese)</option>
+                <option value="ja">日本語 (Japanese)</option>
+              </select>
+            </div>
+            <div class="col-sm-6">
+              <label class="form-label small fw-medium text-body-secondary mb-1" for="modeSelect">
+                <i class="fa-solid fa-microchip me-1"></i><span data-i18n="labelMode">โหมดประมวลผล</span>
+              </label>
+              <select class="form-select rounded-3" id="modeSelect">
+                <option value="api" data-i18n="optModeApi">AI Server (แม่นยำ / ไทใหญ่)</option>
+                <option value="realtime" data-i18n="optModeRt">Real-time เบราว์เซอร์ (เร็ว)</option>
+              </select>
+            </div>
           </div>
-          <div>
-            <label class="lbl" for="modeSelect">โหมดการทำงาน</label>
-            <select id="modeSelect">
-              <option value="api">AI Server API (แม่นยำ / ไทใหญ่)</option>
-              <option value="realtime">Real-time เบราว์เซอร์ (เร็ว)</option>
-            </select>
+
+          <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-2">
+            <span class="badge rounded-pill text-bg-success-subtle text-success-emphasis px-3 py-2 fw-medium" id="statusPill">
+              <i class="fa-solid fa-circle fa-2xs me-1"></i><span id="statusText">พร้อมใช้งาน</span>
+            </span>
+            <small class="text-body-secondary" id="engineTag">Engine: AI Server API</small>
           </div>
-        </div>
 
-        <div class="status-bar">
-          <div class="status-pill" id="statusPill">
-            <span class="dot"></span>
-            <span id="statusText">พร้อมใช้งาน</span>
+          <div class="viz-box mb-3">
+            <div class="d-flex justify-content-between small mb-1 opacity-75">
+              <span id="timerText"><i class="fa-regular fa-clock me-1"></i>00:00</span>
+              <span id="vizLabel">คลื่นเสียงพร้อมรับคำพูด</span>
+            </div>
+            <canvas id="visualizer" width="520" height="60"></canvas>
           </div>
-          <span class="engine-tag" id="engineTag">Engine: AI Backend API</span>
-        </div>
 
-        <div class="viz-panel">
-          <div class="viz-meta">
-            <span id="timerText">00:00</span>
-            <span id="vizLabel">คลื่นเสียงพร้อมรับคำพูด</span>
+          <div class="d-flex flex-column align-items-center py-2">
+            <button id="micBtn" type="button" aria-label="Record">
+              <i class="fa-solid fa-microphone" id="micIcon"></i>
+            </button>
+            <div class="text-body-secondary small text-center mt-3" id="micHint">
+              กดปุ่มไมโครโฟนเพื่อเริ่มพูด แล้วกดอีกครั้งเมื่อพูดจบ
+            </div>
           </div>
-          <canvas id="visualizer" width="560" height="60"></canvas>
-        </div>
 
-        <div class="mic-center">
-          <button id="micBtn" type="button" aria-label="กดเพื่อเริ่มหรือหยุดพูด">🎤</button>
-          <div class="mic-hint" id="micHint">กดปุ่มไมโครโฟนเพื่อเริ่มพูด แล้วกดอีกครั้งเมื่อพูดจบ</div>
-        </div>
+          <div class="row g-2 mt-2">
+            <div class="col-4">
+              <label class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" for="audioFileInput">
+                <i class="fa-solid fa-folder-open me-1"></i><span data-i18n="btnUpload">อัปโหลด</span>
+              </label>
+              <input type="file" id="audioFileInput" accept="audio/*" hidden />
+            </div>
+            <div class="col-4">
+              <button class="btn btn-primary w-100 rounded-3 btn-sm py-2" id="sendApiBtn" type="button" disabled>
+                <i class="fa-solid fa-rotate-right me-1"></i><span data-i18n="btnRetry">ถอดซ้ำ</span>
+              </button>
+            </div>
+            <div class="col-4">
+              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" id="downloadAudioBtn" type="button" disabled>
+                <i class="fa-solid fa-download me-1"></i><span data-i18n="btnDlAudio">โหลดเสียง</span>
+              </button>
+            </div>
+          </div>
 
-        <div class="tool-row">
-          <label class="btn" for="audioFileInput">📁 อัปโหลดไฟล์เสียง</label>
-          <input type="file" id="audioFileInput" accept="audio/*" hidden />
-          <button class="btn primary" id="sendApiBtn" type="button" disabled>🚀 ถอดเสียงอีกครั้ง</button>
-          <button class="btn" id="downloadAudioBtn" type="button" disabled>💾 โหลดเสียง</button>
-        </div>
+          <audio id="audioPlayer" controls class="w-100 mt-3 d-none"></audio>
+          <div class="alert alert-danger py-2 px-3 small rounded-3 mt-3 mb-0 d-none" id="errorAlert" role="alert"></div>
 
-        <audio id="audioPlayer" controls></audio>
-        <div class="alert" id="errorAlert" role="alert"></div>
-
-        <div class="font-bar">
-          <span id="fontStatus">ฟอนต์แสดงผล: NamTeng2017 / Padauk</span>
-          <label for="fontUpload">⬆️ อัปโหลดฟอนต์ .ttf</label>
-          <input type="file" id="fontUpload" accept=".ttf,.otf,.woff,.woff2" hidden />
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mt-3 px-3 py-2 rounded-3 border border-dashed bg-body-tertiary small">
+            <span class="text-body-secondary text-truncate" id="fontStatus">
+              <i class="fa-solid fa-font me-1"></i>NamTeng2017 / Padauk
+            </span>
+            <label for="fontUpload" class="text-primary fw-medium mb-0" style="cursor:pointer;">
+              <i class="fa-solid fa-upload me-1"></i><span data-i18n="btnFont">อัปโหลด .ttf</span>
+            </label>
+            <input type="file" id="fontUpload" accept=".ttf,.otf,.woff,.woff2" hidden />
+          </div>
         </div>
       </div>
 
-      <!-- ฝั่งขวา: ข้อความผลลัพธ์ -->
-      <div class="card">
-        <div class="output-head">
-          <h2>ผลลัพธ์ข้อความ</h2>
-          <div style="display:flex;gap:6px;">
-            <button class="icon-btn" id="copyBtn" type="button">📋 คัดลอก</button>
-            <button class="icon-btn" id="downloadTxtBtn" type="button">⬇️ .txt</button>
-            <button class="icon-btn" id="clearBtn" type="button">🗑️ ล้าง</button>
+      <!-- Right: Output -->
+      <div class="col-lg-6">
+        <div class="card app-card p-3 p-md-4">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-2 mb-2">
+            <h2 class="h6 fw-semibold mb-0">
+              <i class="fa-regular fa-file-lines text-primary me-1"></i><span data-i18n="outputTitle">ผลลัพธ์ข้อความ</span>
+            </h2>
+            <div class="d-flex gap-1">
+              <button class="btn btn-outline-primary btn-sm rounded-3" id="copyBtn" type="button">
+                <i class="fa-regular fa-copy me-1"></i><span data-i18n="btnCopy">คัดลอก</span>
+              </button>
+              <button class="btn btn-outline-secondary btn-sm rounded-3" id="downloadTxtBtn" type="button">
+                <i class="fa-solid fa-file-arrow-down me-1"></i>.txt
+              </button>
+              <button class="btn btn-outline-danger btn-sm rounded-3" id="clearBtn" type="button">
+                <i class="fa-regular fa-trash-can me-1"></i><span data-i18n="btnClear">ล้าง</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="interim" class="small text-body-secondary fst-italic shan-text" style="min-height:20px;" aria-live="polite"></div>
+          <textarea class="form-control rounded-3" id="output" placeholder="ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง"></textarea>
+
+          <div class="d-flex justify-content-between small text-body-secondary mt-2 mb-3">
+            <span id="charCount">0 ตัวอักษร</span>
+            <span id="detectedInfo">-</span>
+          </div>
+
+          <div class="row g-2">
+            <div class="col-7">
+              <button class="btn btn-success w-100 rounded-3 btn-sm py-2" id="saveHistoryBtn" type="button">
+                <i class="fa-regular fa-bookmark me-1"></i><span data-i18n="btnSaveHist">บันทึกลงประวัติ</span>
+              </button>
+            </div>
+            <div class="col-5">
+              <button class="btn btn-outline-secondary w-100 rounded-3 btn-sm py-2" id="appendSpaceBtn" type="button">
+                <i class="fa-solid fa-arrows-left-right me-1"></i><span data-i18n="btnSpace">เว้นวรรค</span>
+              </button>
+            </div>
           </div>
         </div>
-
-        <div id="interim" aria-live="polite"></div>
-        <textarea id="output" placeholder="ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง"></textarea>
-
-        <div class="output-meta">
-          <span id="charCount">0 ตัวอักษร</span>
-          <span id="detectedInfo">ยังไม่มีข้อมูลการถอดเสียง</span>
-        </div>
-
-        <div class="tool-row" style="margin-top:0;">
-          <button class="btn" id="saveHistoryBtn" type="button">💾 บันทึกลงประวัติ</button>
-          <button class="btn" id="appendSpaceBtn" type="button">␣ เว้นวรรค</button>
-        </div>
       </div>
+    </div>
+
+    <!-- History -->
+    <section class="card app-card p-3 p-md-4 mt-4">
+      <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="h6 fw-semibold mb-0">
+          <i class="fa-solid fa-clock-rotate-left text-primary me-1"></i><span data-i18n="histTitle">ประวัติการถอดเสียงล่าสุด</span>
+        </h2>
+        <button class="btn btn-outline-secondary btn-sm rounded-3" id="clearHistoryBtn" type="button">
+          <i class="fa-regular fa-trash-can me-1"></i><span data-i18n="btnClearHist">ล้างประวัติ</span>
+        </button>
+      </div>
+      <div class="history-scroll d-flex flex-column gap-2" id="historyList"></div>
     </section>
 
-    <!-- ประวัติการใช้งาน -->
-    <section class="card" aria-label="ประวัติการถอดเสียง">
-      <div class="output-head">
-        <h2>ประวัติการถอดเสียงล่าสุด</h2>
-        <button class="icon-btn" id="clearHistoryBtn" type="button">ล้างประวัติทั้งหมด</button>
+    <!-- Features -->
+    <section class="row g-3 mt-2">
+      <div class="col-md-4">
+        <div class="card app-card p-3 h-100">
+          <div class="feature-icon bg-primary-subtle text-primary mb-2"><i class="fa-solid fa-comment-dots"></i></div>
+          <h3 class="h6 fw-semibold mb-1" data-i18n="feat1Title">รองรับภาษาไทใหญ่ (Shan)</h3>
+          <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat1Desc">ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน</p>
+        </div>
       </div>
-      <div class="history-list" id="historyList">
-        <div style="color:var(--muted);font-size:0.88rem;">ยังไม่มีประวัติการถอดเสียง</div>
+      <div class="col-md-4">
+        <div class="card app-card p-3 h-100">
+          <div class="feature-icon bg-success-subtle text-success mb-2"><i class="fa-solid fa-earth-asia"></i></div>
+          <h3 class="h6 fw-semibold mb-1" data-i18n="feat2Title">พูดได้หลายภาษาในเว็บเดียว</h3>
+          <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat2Desc">รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมด Auto พูดภาษาไหนระบบเขียนเป็นภาษานั้น</p>
+        </div>
       </div>
-    </section>
-
-    <!-- จุดเด่นของระบบ (ดีต่อ SEO และผู้ใช้งานใหม่) -->
-    <section class="features" aria-label="คุณสมบัติหลัก">
-      <article class="feature-box">
-        <div aria-hidden="true" style="font-size:1.4rem;">🗣️</div>
-        <h3>รองรับภาษาไทใหญ่ (Shan)</h3>
-        <p>เชื่อมต่อโมเดล AI เฉพาะภาษาไทใหญ่ พร้อมระบบแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน</p>
-      </article>
-      <article class="feature-box">
-        <div aria-hidden="true" style="font-size:1.4rem;">🌐</div>
-        <h3>พูดได้หลายภาษาในเว็บเดียว</h3>
-        <p>รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมดตรวจจับอัตโนมัติ (Auto) พูดภาษาไหนระบบเขียนเป็นภาษานั้น</p>
-      </article>
-      <article class="feature-box">
-        <div aria-hidden="true" style="font-size:1.4rem;">📱</div>
-        <h3>ใช้งานได้ทุกอุปกรณ์</h3>
-        <p>ออกแบบ Responsive สำหรับ Android, iPhone, iPad และคอมพิวเตอร์ ทั้งแบบพูดสดและอัปโหลดไฟล์เสียง</p>
-      </article>
+      <div class="col-md-4">
+        <div class="card app-card p-3 h-100">
+          <div class="feature-icon bg-info-subtle text-info-emphasis mb-2"><i class="fa-solid fa-mobile-screen-button"></i></div>
+          <h3 class="h6 fw-semibold mb-1" data-i18n="feat3Title">ใช้งานได้ทุกอุปกรณ์</h3>
+          <p class="small text-body-secondary mb-0 shan-text" data-i18n="feat3Desc">รองรับมือถือ Android, iPhone, แท็บเล็ต และคอมพิวเตอร์ ทั้งแบบพูดสดและอัปโหลดไฟล์เสียง</p>
+        </div>
+      </div>
     </section>
   </main>
 
-  <footer>
-    © 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham • รองรับทุกเบราว์เซอร์สมัยใหม่ (แนะนำ Google Chrome)
+  <footer class="py-3 text-center small text-body-secondary">
+    <div class="container">
+      <span data-i18n="footerText">© 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham</span>
+    </div>
   </footer>
 
-  <!-- Modal ตั้งค่า API -->
-  <div class="modal-backdrop" id="settingsModal" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
-    <div class="modal">
-      <h3 id="settingsTitle">⚙️ ตั้งค่า Backend API</h3>
-      <p>ใส่ลิงก์ endpoint <code>/api/transcribe</code> จาก Google Colab (Cloudflare Tunnel) หรือ Hugging Face Spaces</p>
-      <label class="lbl" for="apiUrlInput">API URL</label>
-      <input type="url" id="apiUrlInput" placeholder="https://xxxx.trycloudflare.com/api/transcribe" />
-      <div class="modal-actions">
-        <button class="btn" id="resetApiBtn" type="button" style="flex:0 0 auto;">คืนค่าเริ่มต้น</button>
-        <button class="btn" id="closeSettingsBtn" type="button" style="flex:0 0 auto;">ยกเลิก</button>
-        <button class="btn primary" id="saveSettingsBtn" type="button" style="flex:0 0 auto;">บันทึก</button>
+  <!-- Bootstrap Toast -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="liveToast" class="toast align-items-center text-bg-dark border-0 rounded-pill px-2" role="status" aria-live="polite">
+      <div class="d-flex">
+        <div class="toast-body small" id="toastMsg">OK</div>
       </div>
     </div>
   </div>
 
-  <div class="toast" id="toast"></div>
+  <!-- Bootstrap 5.3 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   <script>
-    const DEFAULT_API_URL = 'https://rochester-beverages-awarded-watched.trycloudflare.com/api/transcribe';
+    // =========================================================================
+    // ตั้งค่า Backend API ไว้ในโค้ด (ซ่อนจากหน้าเว็บเพื่อให้ทุกคนใช้งานได้ทันที)
+    // เปลี่ยนลิงก์ตรงนี้เมื่อรัน Google Colab ใหม่ หรือย้ายขึ้น Hugging Face Spaces
+    // =========================================================================
+    const API_URL = 'https://rochester-beverages-awarded-watched.trycloudflare.com/api/transcribe';
+
+    // ชุดคำแปล UI 3 ภาษา: ไทย (th), ไทใหญ่ (shn), อังกฤษ (en)
+    const I18N = {
+      th: {
+        brandTitle: 'Shan AI Voice to Text',
+        brandSub: 'แปลงเสียงพูดเป็นข้อความหลายภาษา',
+        heroTitle1: 'แปลงเสียงพูดเป็นข้อความ',
+        heroTitle2: 'รองรับภาษาไทใหญ่ & หลายภาษา',
+        heroDesc: 'พูดเป็นภาษาไทใหญ่ (ၵႂၢမ်းတႆး), ไทย, อังกฤษ, พม่า, จีน หรือญี่ปุ่น ให้ AI พิมพ์ออกมาเป็นข้อความทันที ใช้งานฟรีทุกอุปกรณ์',
+        labelLang: 'เลือกภาษาที่พูด',
+        optAuto: 'Auto (ตรวจจับอัตโนมัติ)',
+        labelMode: 'โหมดประมวลผล',
+        optModeApi: 'AI Server (แม่นยำ / ไทใหญ่)',
+        optModeRt: 'Real-time เบราว์เซอร์ (เร็ว)',
+        statusReady: 'พร้อมใช้งาน',
+        statusRec: 'กำลังบันทึกเสียง...',
+        statusListen: 'กำลังฟังเสียง...',
+        statusBusy: 'กำลังถอดเสียงด้วย AI...',
+        statusDone: 'ถอดเสียงเรียบร้อยแล้ว',
+        statusErr: 'เชื่อมต่อ API ไม่สำเร็จ',
+        vizReady: 'คลื่นเสียงพร้อมรับคำพูด',
+        vizRec: 'กำลังรับเสียงพูด กดปุ่มเดิมเมื่อพูดจบ',
+        vizBusy: 'กำลังส่งไฟล์เสียงไปประมวลผล',
+        hintApi: 'กดปุ่มไมโครโฟนเพื่ออัดเสียง ระบบจะถอดข้อความอัตโนมัติเมื่อกดหยุด',
+        hintRt: 'กดปุ่มไมโครโฟนแล้วพูด ข้อความจะขึ้นทันทีแบบเรียลไทม์',
+        btnUpload: 'อัปโหลด',
+        btnRetry: 'ถอดซ้ำ',
+        btnDlAudio: 'โหลดเสียง',
+        btnFont: 'อัปโหลด .ttf',
+        outputTitle: 'ผลลัพธ์ข้อความ',
+        outputPlaceholder: 'ข้อความที่ถอดเสียงได้จะปรากฏที่นี่... สามารถแก้ไขได้โดยตรง',
+        btnCopy: 'คัดลอก',
+        btnClear: 'ล้าง',
+        btnSaveHist: 'บันทึกลงประวัติ',
+        btnSpace: 'เว้นวรรค',
+        histTitle: 'ประวัติการถอดเสียงล่าสุด',
+        btnClearHist: 'ล้างประวัติ',
+        histEmpty: 'ยังไม่มีประวัติการถอดเสียง',
+        charsLabel: 'ตัวอักษร',
+        feat1Title: 'รองรับภาษาไทใหญ่ (Shan)',
+        feat1Desc: 'ใช้โมเดล AI เฉพาะภาษาไทใหญ่ พร้อมแสดงผลฟอนต์ Unicode (NamTeng2017 / Padauk) ครบถ้วน',
+        feat2Title: 'พูดได้หลายภาษาในเว็บเดียว',
+        feat2Desc: 'รองรับไทย อังกฤษ พม่า จีน ญี่ปุ่น และโหมด Auto พูดภาษาไหนระบบเขียนเป็นภาษานั้น',
+        feat3Title: 'ใช้งานได้ทุกอุปกรณ์',
+        feat3Desc: 'รองรับมือถือ Android, iPhone, แท็บเล็ต และคอมพิวเตอร์ ทั้งแบบพูดสดและอัปโหลดไฟล์เสียง',
+        footerText: '© 2026 Shan AI Voice to Text • พัฒนาโดย Khurkham',
+        toastCopied: 'คัดลอกข้อความเรียบร้อยแล้ว',
+        toastSaved: 'บันทึกลงประวัติแล้ว',
+        toastDone: 'ถอดเสียงสำเร็จ',
+        toastApiOnly: 'ภาษาไทใหญ่และโหมด Auto ใช้ผ่าน AI Server API',
+        errApi: 'เชื่อมต่อ API ไม่สำเร็จ กรุณาลองใหม่อีกครั้ง',
+        errMic: 'เปิดไมโครโฟนไม่ได้ กรุณาอนุญาตการใช้ไมค์ในเบราว์เซอร์',
+        errNoSr: 'เบราว์เซอร์นี้ไม่รองรับ Real-time กรุณาใช้โหมด AI Server หรือเปิดใน Google Chrome',
+      },
+      shn: {
+        brandTitle: 'Shan AI Voice to Text',
+        brandSub: 'ပိၼ်ႇသဵင်လၢတ်ႈ ပဵၼ်လိၵ်ႈ လၢႆၽႃႇသႃႇ',
+        heroTitle1: 'ပိၼ်ႇသဵင်လၢတ်ႈ ပဵၼ်လိၵ်ႈ',
+        heroTitle2: 'ၵမ်ႉထႅမ် ၵႂၢမ်းတႆး လႄႈ လၢႆၽႃႇသႃႇ',
+        heroDesc: 'လၢတ်ႈၵႂၢမ်းတႆး၊ ၵႂၢမ်းထႆး၊ ဢိင်းၵလဵတ်ႈ၊ မၢၼ်ႈ၊ ၶႄႇ ဢမ်ႇၼၼ် ၵျႃႇပၢၼ်ႇ ႁႂ်ႈ AI တႅမ်ႈဢွၵ်ႇပဵၼ်လိၵ်ႈၵမ်းလဵဝ် ၸႂ်ႉလႆႈလၢႆလၢႆ',
+        labelLang: 'လိူၵ်ႈၽႃႇသႃႇ ဢၼ်တေလၢတ်ႈ',
+        optAuto: 'Auto (ႁႃၽႃႇသႃႇ ႁင်းမၼ်း)',
+        labelMode: 'လၢႆးႁဵတ်းၵၢၼ်',
+        optModeApi: 'AI Server (မႅၼ်ႈယမ် / ၵႂၢမ်းတႆး)',
+        optModeRt: 'Real-time ၼႂ်းပရၢဝ်ႇသႃႇ (ဝႆး)',
+        statusReady: 'တူဝ်ႈတၼ်းယဝ်ႉ',
+        statusRec: 'တိုၵ်ႉဢတ်းသဵင်...',
+        statusListen: 'တိုၵ်ႉထွမ်ႇသဵင်...',
+        statusBusy: 'AI တိုၵ်ႉပိၼ်ႇသဵင်...',
+        statusDone: 'ပိၼ်ႇသဵင်ယဝ်ႉတူဝ်ႈယဝ်ႉ',
+        statusErr: 'ၵပ်းသိုပ်ႇ API ဢမ်ႇလႆႈ',
+        vizReady: 'တူဝ်ႈတၼ်းႁပ်ႉသဵင်လၢတ်ႈ',
+        vizRec: 'တိုၵ်ႉႁပ်ႉသဵင်လၢတ်ႈ လၢတ်ႈယဝ်ႉတဵၵ်းထႅင်ႈၵမ်းၼိုင်ႈ',
+        vizBusy: 'တိုၵ်ႉသူင်ႇၾၢႆႇသဵင်ၵႂႃႇပိၼ်ႇ',
+        hintApi: 'တဵၵ်းမႆႉသေလၢတ်ႈ ပေႃးၵိုတ်းယဝ်ႉ တေပိၼ်ႇပဵၼ်လိၵ်ႈႁင်းမၼ်း',
+        hintRt: 'တဵၵ်းမႆႉသေလၢတ်ႈ လိၵ်ႈတေဢွၵ်ႇမႃးၵမ်းလဵဝ်',
+        btnUpload: 'ဢၢပ်ႉလူတ်ႇ',
+        btnRetry: 'ပိၼ်ႇၶိုၼ်း',
+        btnDlAudio: 'လူတ်ႇသဵင်',
+        btnFont: 'ဢၢပ်ႉလူတ်ႇ .ttf',
+        outputTitle: 'လိၵ်ႈဢၼ်ပိၼ်ႇလႆႈ',
+        outputPlaceholder: 'လိၵ်ႈဢၼ်ပိၼ်ႇလႆႈ တေဢွၵ်ႇမႃးတီႈၼႆႈ... မႄးလႆႈၵမ်းသိုဝ်ႈ',
+        btnCopy: 'ၵူတ်းၵူး',
+        btnClear: 'လၢင်ႉ',
+        btnSaveHist: 'သိမ်းဝႆႉပိုၼ်း',
+        btnSpace: 'ၶၼ်ႈဝၢၵ်ႈ',
+        histTitle: 'ပိုၼ်းၵၢၼ်ပိၼ်ႇသဵင်',
+        btnClearHist: 'လၢင်ႉပိုၼ်း',
+        histEmpty: 'ပႆႇမီးပိုၼ်းၵၢၼ်ပိၼ်ႇသဵင်',
+        charsLabel: 'တူဝ်လိၵ်ႈ',
+        feat1Title: 'ၵမ်ႉထႅမ်ၵႂၢမ်းတႆး (Shan)',
+        feat1Desc: 'ၸႂ်ႉ AI ဢၼ်သွၼ်ဝႆႉပုၼ်ႈတႃႇၵႂၢမ်းတႆး ပႃးၾွၼ်ႉ Unicode (NamTeng2017 / Padauk)',
+        feat2Title: 'လၢတ်ႈလႆႈလၢႆၽႃႇသႃႇ',
+        feat2Desc: 'ၵမ်ႉထႅမ် ထႆး၊ ဢိင်းၵလဵတ်ႈ၊ မၢၼ်ႈ၊ ၶႄႇ၊ ၵျႃႇပၢၼ်ႇ လႄႈ Auto',
+        feat3Title: 'ၸႂ်ႉလႆႈၵူႈၶိူင်ႈ',
+        feat3Desc: 'ၸႂ်ႉလႆႈၼိူဝ် Android, iPhone, Tablet လႄႈ ၶွမ်ႇပိဝ်ႇတႃႇ',
+        footerText: '© 2026 Shan AI Voice to Text • ၶူင်သၢင်ႈလူၺ်ႈ Khurkham',
+        toastCopied: 'ၵူတ်းၵူးလိၵ်ႈယဝ်ႉတူဝ်ႈ',
+        toastSaved: 'သိမ်းပိုၼ်းယဝ်ႉတူဝ်ႈ',
+        toastDone: 'ပိၼ်ႇသဵင်ဢွင်ႇမၢၼ်',
+        toastApiOnly: 'ၵႂၢမ်းတႆး လႄႈ Auto တေႃႉၸႂ်ႉ AI Server API',
+        errApi: 'ၵပ်းသိုပ်ႇ API ဢမ်ႇလႆႈ ၶႅၼ်းတေႃႈလွင်းထႅင်ႈၵမ်းၼိုင်ႈ',
+        errMic: 'ပိုတ်ႇမႆႉဢမ်ႇလႆႈ ၶႅၼ်းတေႃႈပၼ်ၶႂၢင်ႉၼႂ်းပရၢဝ်ႇသႃႇ',
+        errNoSr: 'ပရၢဝ်ႇသႃႇၼႆႉ ဢမ်ႇၵမ်ႉထႅမ် Real-time ၸႂ်ႉ AI Server ဢမ်ႇၼၼ် Google Chrome',
+      },
+      en: {
+        brandTitle: 'Shan AI Voice to Text',
+        brandSub: 'Multilingual AI Speech Recognition',
+        heroTitle1: 'Voice to Text for',
+        heroTitle2: 'Shan & Multiple Languages',
+        heroDesc: 'Speak in Shan (ၵႂၢမ်းတႆး), Thai, English, Burmese, Chinese, or Japanese and convert speech into text instantly across all devices.',
+        labelLang: 'Speaking Language',
+        optAuto: 'Auto (Detect Language)',
+        labelMode: 'Processing Mode',
+        optModeApi: 'AI Server (Accurate / Shan)',
+        optModeRt: 'Browser Real-time (Fast)',
+        statusReady: 'Ready',
+        statusRec: 'Recording...',
+        statusListen: 'Listening...',
+        statusBusy: 'Transcribing with AI...',
+        statusDone: 'Transcription complete',
+        statusErr: 'API connection failed',
+        vizReady: 'Ready to capture voice',
+        vizRec: 'Recording... tap again when done',
+        vizBusy: 'Sending audio for transcription',
+        hintApi: 'Tap the microphone to record. Audio is transcribed automatically when stopped.',
+        hintRt: 'Tap the microphone and speak to see text appear in real time.',
+        btnUpload: 'Upload',
+        btnRetry: 'Retry',
+        btnDlAudio: 'Save Audio',
+        btnFont: 'Load .ttf',
+        outputTitle: 'Transcribed Text',
+        outputPlaceholder: 'Your transcribed text will appear here... Feel free to edit directly.',
+        btnCopy: 'Copy',
+        btnClear: 'Clear',
+        btnSaveHist: 'Save to History',
+        btnSpace: 'Space',
+        histTitle: 'Recent History',
+        btnClearHist: 'Clear History',
+        histEmpty: 'No transcription history yet',
+        charsLabel: 'characters',
+        feat1Title: 'Shan (Tai Yai) Support',
+        feat1Desc: 'Powered by a Shan-focused AI model with Unicode font support (NamTeng2017 / Padauk).',
+        feat2Title: 'Multilingual in One Place',
+        feat2Desc: 'Supports Thai, English, Burmese, Chinese, Japanese, and Auto language detection.',
+        feat3Title: 'Works on All Devices',
+        feat3Desc: 'Responsive Bootstrap UI for Android, iPhone, tablets, and desktop browsers.',
+        footerText: '© 2026 Shan AI Voice to Text • Built by Khurkham',
+        toastCopied: 'Copied to clipboard',
+        toastSaved: 'Saved to history',
+        toastDone: 'Transcription complete',
+        toastApiOnly: 'Shan and Auto mode require AI Server API',
+        errApi: 'Could not reach the API server. Please try again later.',
+        errMic: 'Microphone access denied. Please allow permission in your browser.',
+        errNoSr: 'Real-time speech is not supported in this browser. Use AI Server mode or Google Chrome.',
+      },
+    };
+
     const SPEECH_LANG_MAP = {
       th: 'th-TH',
       en: 'en-US',
@@ -796,7 +601,7 @@
     };
 
     const state = {
-      apiUrl: localStorage.getItem('shan_stt_api_url') || DEFAULT_API_URL,
+      uiLang: localStorage.getItem('shan_ui_lang') || 'th',
       isRecording: false,
       recognition: null,
       mediaRecorder: null,
@@ -809,10 +614,13 @@
       rafId: null,
       timerId: null,
       seconds: 0,
+      statusKey: 'statusReady',
       history: JSON.parse(localStorage.getItem('shan_stt_history') || '[]'),
     };
 
     const el = (id) => document.getElementById(id);
+    const t = (key) => (I18N[state.uiLang] && I18N[state.uiLang][key]) || I18N.th[key] || key;
+
     const langSelect = el('langSelect');
     const modeSelect = el('modeSelect');
     const statusPill = el('statusPill');
@@ -821,6 +629,7 @@
     const timerText = el('timerText');
     const vizLabel = el('vizLabel');
     const micBtn = el('micBtn');
+    const micIcon = el('micIcon');
     const micHint = el('micHint');
     const sendApiBtn = el('sendApiBtn');
     const downloadAudioBtn = el('downloadAudioBtn');
@@ -832,31 +641,64 @@
     const detectedInfo = el('detectedInfo');
     const canvas = el('visualizer');
     const ctx = canvas.getContext('2d');
+    const toastInstance = new bootstrap.Toast(el('liveToast'), { delay: 2200 });
 
     function showToast(msg) {
-      const t = el('toast');
-      t.textContent = msg;
-      t.classList.add('show');
-      setTimeout(() => t.classList.remove('show'), 2200);
+      el('toastMsg').textContent = msg;
+      toastInstance.show();
     }
 
-    function setStatus(text, type = 'ok') {
-      statusText.textContent = text;
-      statusPill.className = 'status-pill' + (type === 'recording' ? ' recording' : type === 'busy' ? ' busy' : '');
+    function applyUILang(lang) {
+      state.uiLang = lang;
+      localStorage.setItem('shan_ui_lang', lang);
+      document.documentElement.lang = lang;
+
+      document.querySelectorAll('.ui-lang-btn').forEach((btn) => {
+        const active = btn.dataset.lang === lang;
+        btn.classList.toggle('btn-primary', active);
+        btn.classList.toggle('btn-outline-primary', !active);
+      });
+
+      document.querySelectorAll('[data-i18n]').forEach((node) => {
+        const key = node.dataset.i18n;
+        node.textContent = t(key);
+      });
+
+      output.placeholder = t('outputPlaceholder');
+      statusText.textContent = t(state.statusKey);
+      vizLabel.textContent = state.isRecording ? t('vizRec') : t('vizReady');
+      syncEngineUI();
+      updateCharCount();
+      renderHistory();
+    }
+
+    document.querySelectorAll('.ui-lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => applyUILang(btn.dataset.lang));
+    });
+
+    function setStatus(key, variant = 'success') {
+      state.statusKey = key;
+      statusText.textContent = t(key);
+      statusPill.className = 'badge rounded-pill px-3 py-2 fw-medium ' + (
+        variant === 'danger'
+          ? 'text-bg-danger-subtle text-danger-emphasis'
+          : variant === 'warning'
+            ? 'text-bg-warning-subtle text-warning-emphasis'
+            : 'text-bg-success-subtle text-success-emphasis'
+      );
     }
 
     function showError(msg) {
       if (!msg) {
-        errorAlert.classList.remove('show');
+        errorAlert.classList.add('d-none');
         return;
       }
       errorAlert.textContent = msg;
-      errorAlert.classList.add('show');
+      errorAlert.classList.remove('d-none');
     }
 
     function updateCharCount() {
-      const len = output.value.length;
-      charCount.textContent = `${len.toLocaleString('th-TH')} ตัวอักษร`;
+      charCount.textContent = `${output.value.length.toLocaleString()} ${t('charsLabel')}`;
     }
 
     function formatTime(sec) {
@@ -867,23 +709,21 @@
 
     function startTimer() {
       state.seconds = 0;
-      timerText.textContent = '00:00';
+      timerText.innerHTML = `<i class="fa-regular fa-clock me-1"></i>00:00`;
       clearInterval(state.timerId);
       state.timerId = setInterval(() => {
         state.seconds++;
-        timerText.textContent = formatTime(state.seconds);
+        timerText.innerHTML = `<i class="fa-regular fa-clock me-1"></i>${formatTime(state.seconds)}`;
       }, 1000);
     }
 
-    function stopTimer() {
-      clearInterval(state.timerId);
-    }
+    function stopTimer() { clearInterval(state.timerId); }
 
     function drawIdleWave() {
       cancelAnimationFrame(state.rafId);
       ctx.fillStyle = '#0f172a';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
-      ctx.strokeStyle = 'rgba(96, 165, 250, 0.5)';
+      ctx.strokeStyle = 'rgba(96, 165, 250, 0.55)';
       ctx.lineWidth = 2;
       ctx.beginPath();
       const mid = canvas.height / 2;
@@ -928,7 +768,7 @@
 
     function stopStream() {
       if (state.stream) {
-        state.stream.getTracks().forEach((t) => t.stop());
+        state.stream.getTracks().forEach((tr) => tr.stop());
         state.stream = null;
       }
       if (state.audioCtx) {
@@ -938,17 +778,23 @@
       drawIdleWave();
     }
 
+    function setMicRecordingUI(active) {
+      state.isRecording = active;
+      micBtn.classList.toggle('recording', active);
+      micIcon.className = active ? 'fa-solid fa-stop' : 'fa-solid fa-microphone';
+    }
+
     function syncEngineUI() {
       const lang = langSelect.value;
       if (lang === 'shn' || lang === 'auto') {
         modeSelect.value = 'api';
       }
       if (modeSelect.value === 'api') {
-        engineTag.textContent = 'Engine: AI Backend API';
-        micHint.textContent = 'กดปุ่มไมค์เพื่ออัดเสียง ระบบจะส่งไปถอดข้อความอัตโนมัติเมื่อกดหยุด';
+        engineTag.textContent = 'Engine: AI Server API';
+        micHint.textContent = t('hintApi');
       } else {
-        engineTag.textContent = 'Engine: Web Speech API (Real-time)';
-        micHint.textContent = 'กดปุ่มไมค์แล้วพูด ข้อความจะขึ้นทันทีแบบเรียลไทม์';
+        engineTag.textContent = 'Engine: Web Speech API';
+        micHint.textContent = t('hintRt');
       }
     }
 
@@ -962,16 +808,13 @@
       if (state.isRecording) stopActive();
       if ((langSelect.value === 'shn' || langSelect.value === 'auto') && modeSelect.value === 'realtime') {
         modeSelect.value = 'api';
-        showToast('ภาษาไทใหญ่และโหมด Auto ต้องใช้ AI Server API');
+        showToast(t('toastApiOnly'));
       }
       syncEngineUI();
       showError('');
     };
 
-    micBtn.onclick = () => {
-      if (state.isRecording) stopActive();
-      else startActive();
-    };
+    micBtn.onclick = () => (state.isRecording ? stopActive() : startActive());
 
     function startActive() {
       showError('');
@@ -987,30 +830,29 @@
     function startRealtimeSpeech() {
       const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
       if (!SR) {
-        showError('เบราว์เซอร์นี้ไม่รองรับ Web Speech API กรุณาเปลี่ยนไปใช้โหมด AI Server API หรือเปิดใน Google Chrome');
+        showError(t('errNoSr'));
         return;
       }
-      const recognition = new SR();
-      state.recognition = recognition;
-      recognition.continuous = true;
-      recognition.interimResults = true;
-      recognition.lang = SPEECH_LANG_MAP[langSelect.value] || 'th-TH';
+      const rec = new SR();
+      state.recognition = rec;
+      rec.continuous = true;
+      rec.interimResults = true;
+      rec.lang = SPEECH_LANG_MAP[langSelect.value] || 'th-TH';
 
-      recognition.onstart = () => {
-        state.isRecording = true;
-        micBtn.classList.add('recording');
-        setStatus('กำลังฟังเสียง...', 'recording');
-        vizLabel.textContent = 'กำลังรับเสียงพูดแบบเรียลไทม์';
+      rec.onstart = () => {
+        setMicRecordingUI(true);
+        setStatus('statusListen', 'danger');
+        vizLabel.textContent = t('vizRec');
         startTimer();
       };
 
-      recognition.onresult = (e) => {
+      rec.onresult = (e) => {
         let inter = '';
         let fin = '';
         for (let i = e.resultIndex; i < e.results.length; i++) {
-          const text = e.results[i][0].transcript;
-          if (e.results[i].isFinal) fin += text + ' ';
-          else inter += text;
+          const txt = e.results[i][0].transcript;
+          if (e.results[i].isFinal) fin += txt + ' ';
+          else inter += txt;
         }
         if (fin) {
           output.value += fin;
@@ -1019,36 +861,33 @@
         interim.textContent = inter;
       };
 
-      recognition.onerror = (e) => {
-        showError('เกิดข้อผิดพลาด: ' + e.error + (e.error === 'not-allowed' ? ' (กรุณาอนุญาตการใช้ไมโครโฟน)' : ''));
+      rec.onerror = (e) => {
+        showError(e.error === 'not-allowed' ? t('errMic') : `Error: ${e.error}`);
         stopRealtimeSpeech();
       };
 
-      recognition.onend = () => {
+      rec.onend = () => {
         if (state.isRecording) {
-          state.isRecording = false;
-          micBtn.classList.remove('recording');
+          setMicRecordingUI(false);
           stopTimer();
           interim.textContent = '';
-          setStatus('พร้อมใช้งาน');
-          vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
+          setStatus('statusReady', 'success');
+          vizLabel.textContent = t('vizReady');
         }
       };
 
-      try { recognition.start(); }
-      catch (err) { showError('เริ่มรับเสียงไม่ได้: ' + err.message); }
+      try { rec.start(); } catch (err) { showError(err.message); }
     }
 
     function stopRealtimeSpeech() {
-      state.isRecording = false;
-      micBtn.classList.remove('recording');
+      setMicRecordingUI(false);
       stopTimer();
       interim.textContent = '';
       if (state.recognition) {
         try { state.recognition.stop(); } catch (_) {}
       }
-      setStatus('พร้อมใช้งาน');
-      vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
+      setStatus('statusReady', 'success');
+      vizLabel.textContent = t('vizReady');
     }
 
     async function startApiRecording() {
@@ -1072,7 +911,7 @@
           if (state.audioUrl) URL.revokeObjectURL(state.audioUrl);
           state.audioUrl = URL.createObjectURL(state.audioBlob);
           audioPlayer.src = state.audioUrl;
-          audioPlayer.style.display = 'block';
+          audioPlayer.classList.remove('d-none');
           sendApiBtn.disabled = false;
           downloadAudioBtn.disabled = false;
           stopStream();
@@ -1080,20 +919,18 @@
         };
 
         recorder.start();
-        state.isRecording = true;
-        micBtn.classList.add('recording');
-        setStatus('กำลังบันทึกเสียง...', 'recording');
-        vizLabel.textContent = 'กำลังบันทึกเสียง กดปุ่มเดิมเมื่อพูดจบ';
+        setMicRecordingUI(true);
+        setStatus('statusRec', 'danger');
+        vizLabel.textContent = t('vizRec');
         startTimer();
         startVisualizer(stream);
-      } catch (err) {
-        showError('เปิดไมโครโฟนไม่ได้: ' + err.message + ' (ตรวจสอบการอนุญาตไมค์ในเบราว์เซอร์)');
+      } catch (_) {
+        showError(t('errMic'));
       }
     }
 
     function stopApiRecording() {
-      state.isRecording = false;
-      micBtn.classList.remove('recording');
+      setMicRecordingUI(false);
       stopTimer();
       if (state.mediaRecorder && state.mediaRecorder.state !== 'inactive') {
         state.mediaRecorder.stop();
@@ -1108,35 +945,34 @@
 
       micBtn.disabled = true;
       sendApiBtn.disabled = true;
-      setStatus('กำลังถอดเสียงด้วย AI...', 'busy');
-      vizLabel.textContent = 'กำลังส่งไฟล์เสียงไปประมวลผล';
+      setStatus('statusBusy', 'warning');
+      vizLabel.textContent = t('vizBusy');
       showError('');
 
       try {
-        const res = await fetch(state.apiUrl, { method: 'POST', body: fd });
+        const res = await fetch(API_URL, { method: 'POST', body: fd });
         const data = await res.json();
         if (!res.ok) throw new Error(data.detail || 'API Error');
-        const text = (data.text || '').trim();
-        if (text) {
-          output.value = output.value.trim() ? `${output.value.trim()} ${text}` : text;
+        const txt = (data.text || '').trim();
+        if (txt) {
+          output.value = output.value.trim() ? `${output.value.trim()} ${txt}` : txt;
           updateCharCount();
         }
-        detectedInfo.textContent = `โมเดล: ${data.model || 'AI'} • ภาษา: ${data.detected || data.language || apiLang}`;
-        setStatus('ถอดเสียงเรียบร้อยแล้ว');
-        vizLabel.textContent = 'คลื่นเสียงพร้อมรับคำพูด';
-        showToast('ถอดเสียงสำเร็จ');
-      } catch (err) {
-        showError('เชื่อมต่อ API ไม่สำเร็จ: ' + err.message + ' — หากปิด Google Colab ไปแล้ว ให้เปิดใหม่และอัปเดตลิงก์ในเมนู "ตั้งค่า API"');
-        setStatus('เชื่อมต่อ API ไม่สำเร็จ', 'busy');
+        detectedInfo.textContent = `${data.detected || apiLang} • ${data.model || 'AI'}`;
+        setStatus('statusDone', 'success');
+        vizLabel.textContent = t('vizReady');
+        showToast(t('toastDone'));
+      } catch (_) {
+        showError(t('errApi'));
+        setStatus('statusErr', 'warning');
+        vizLabel.textContent = t('vizReady');
       } finally {
         micBtn.disabled = false;
         sendApiBtn.disabled = !state.audioBlob;
       }
     }
 
-    sendApiBtn.onclick = () => {
-      if (state.audioBlob) transcribeViaApi(state.audioBlob);
-    };
+    sendApiBtn.onclick = () => { if (state.audioBlob) transcribeViaApi(state.audioBlob); };
 
     el('audioFileInput').onchange = async (e) => {
       const file = e.target.files[0];
@@ -1145,10 +981,9 @@
       if (state.audioUrl) URL.revokeObjectURL(state.audioUrl);
       state.audioUrl = URL.createObjectURL(file);
       audioPlayer.src = state.audioUrl;
-      audioPlayer.style.display = 'block';
+      audioPlayer.classList.remove('d-none');
       sendApiBtn.disabled = false;
       downloadAudioBtn.disabled = false;
-      showToast(`โหลดไฟล์ ${file.name}`);
       await transcribeViaApi(file);
     };
 
@@ -1160,7 +995,6 @@
       a.click();
     };
 
-    // Font Upload
     el('fontUpload').onchange = async (e) => {
       const file = e.target.files[0];
       if (!file) return;
@@ -1169,24 +1003,19 @@
         const font = new FontFace('CustomFont', buf);
         await font.load();
         document.fonts.add(font);
-        el('fontStatus').textContent = `ใช้งานฟอนต์: ${file.name}`;
-        showToast(`โหลดฟอนต์ ${file.name} แล้ว`);
+        el('fontStatus').innerHTML = `<i class="fa-solid fa-font me-1"></i>${file.name}`;
+        showToast(file.name);
       } catch (err) {
-        showError('โหลดฟอนต์ไม่สำเร็จ: ' + err.message);
+        showError(err.message);
       }
     };
 
-    // Output Actions
     output.oninput = updateCharCount;
-    el('appendSpaceBtn').onclick = () => {
-      output.value += ' ';
-      output.focus();
-      updateCharCount();
-    };
+    el('appendSpaceBtn').onclick = () => { output.value += ' '; output.focus(); updateCharCount(); };
     el('copyBtn').onclick = async () => {
       if (!output.value.trim()) return;
       await navigator.clipboard.writeText(output.value);
-      showToast('คัดลอกข้อความเรียบร้อยแล้ว');
+      showToast(t('toastCopied'));
     };
     el('downloadTxtBtn').onclick = () => {
       if (!output.value.trim()) return;
@@ -1201,43 +1030,44 @@
     el('clearBtn').onclick = () => {
       output.value = '';
       interim.textContent = '';
-      detectedInfo.textContent = 'ยังไม่มีข้อมูลการถอดเสียง';
+      detectedInfo.textContent = '-';
       updateCharCount();
     };
 
-    // History
     function renderHistory() {
       const box = el('historyList');
       if (!state.history.length) {
-        box.innerHTML = '<div style="color:var(--muted);font-size:0.88rem;">ยังไม่มีประวัติการถอดเสียง</div>';
+        box.innerHTML = `<div class="text-body-secondary small">${t('histEmpty')}</div>`;
         return;
       }
       box.innerHTML = state.history.map((item, idx) => `
-        <div class="history-item">
-          <div class="history-text">
+        <div class="d-flex justify-content-between align-items-start gap-2 p-2 px-3 rounded-3 border bg-body-tertiary">
+          <div class="flex-grow-1 shan-text" style="word-break:break-word;">
             <div>${item.text.replace(/</g, '<').replace(/>/g, '>')}</div>
-            <div class="history-meta">${item.lang} • ${item.time}</div>
+            <div class="text-body-secondary" style="font-size:0.75rem;">${item.lang} • ${item.time}</div>
           </div>
-          <button class="icon-btn" type="button" onclick="copyHistory(${idx})">คัดลอก</button>
+          <button class="btn btn-outline-secondary btn-sm rounded-3 flex-shrink-0" type="button" onclick="copyHistory(${idx})">
+            <i class="fa-regular fa-copy"></i>
+          </button>
         </div>
       `).join('');
     }
     window.copyHistory = async (idx) => {
       await navigator.clipboard.writeText(state.history[idx].text);
-      showToast('คัดลอกประวัติแล้ว');
+      showToast(t('toastCopied'));
     };
     el('saveHistoryBtn').onclick = () => {
-      const text = output.value.trim();
-      if (!text) return;
+      const txt = output.value.trim();
+      if (!txt) return;
       state.history.unshift({
-        text,
+        text: txt,
         lang: langSelect.options[langSelect.selectedIndex].text,
         time: new Date().toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' }),
       });
       state.history = state.history.slice(0, 20);
       localStorage.setItem('shan_stt_history', JSON.stringify(state.history));
       renderHistory();
-      showToast('บันทึกประวัติเรียบร้อย');
+      showToast(t('toastSaved'));
     };
     el('clearHistoryBtn').onclick = () => {
       state.history = [];
@@ -1245,38 +1075,24 @@
       renderHistory();
     };
 
-    // Theme
-    const savedTheme = localStorage.getItem('shan_stt_theme') || 'light';
-    document.documentElement.setAttribute('data-theme', savedTheme);
-    el('themeBtn').textContent = savedTheme === 'dark' ? '☀️ ธีม' : '🌙 ธีม';
-    el('themeBtn').onclick = () => {
-      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      document.documentElement.setAttribute('data-theme', next);
-      localStorage.setItem('shan_stt_theme', next);
-      el('themeBtn').textContent = next === 'dark' ? '☀️ ธีม' : '🌙 ธีม';
-    };
-
-    // Settings Modal
-    el('openSettingsBtn').onclick = () => {
-      el('apiUrlInput').value = state.apiUrl;
-      el('settingsModal').classList.add('open');
-    };
-    el('closeSettingsBtn').onclick = () => el('settingsModal').classList.remove('open');
-    el('resetApiBtn').onclick = () => {
-      el('apiUrlInput').value = DEFAULT_API_URL;
-    };
-    el('saveSettingsBtn').onclick = () => {
-      state.apiUrl = el('apiUrlInput').value.trim() || DEFAULT_API_URL;
-      localStorage.setItem('shan_stt_api_url', state.apiUrl);
-      el('settingsModal').classList.remove('open');
-      showToast('บันทึก API URL แล้ว');
+    // Theme (Bootstrap 5 data-bs-theme)
+    const themeBtn = el('themeBtn');
+    function applyTheme(theme) {
+      document.documentElement.setAttribute('data-bs-theme', theme);
+      localStorage.setItem('shan_stt_theme', theme);
+      themeBtn.innerHTML = theme === 'dark'
+        ? '<i class="fa-solid fa-sun"></i>'
+        : '<i class="fa-solid fa-moon"></i>';
+    }
+    applyTheme(localStorage.getItem('shan_stt_theme') || 'light');
+    themeBtn.onclick = () => {
+      const next = document.documentElement.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark';
+      applyTheme(next);
     };
 
     // Init
     drawIdleWave();
-    syncEngineUI();
-    renderHistory();
-    updateCharCount();
+    applyUILang(state.uiLang);
   </script>
 </body>
 </html>
